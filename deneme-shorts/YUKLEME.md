@@ -16,3 +16,9 @@ Görsel kaynağı: "Flooding and submerged car at Teston Bridge on Christmas Day
 Başlık: Deprem başladı: kapı eşiği mi, masanın altı mı? #shorts
 Açıklama: Kapı eşiği öğüdü nereden geliyor ve AFAD ne öneriyor?
 Görsel kaynakları: "Hatay after the earthquake" (Wikimedia Commons, CC BY-SA 4.0); "Drop cover and hold (48914621658)" (Wikimedia Commons, CC BY 2.0).
+
+## 04_ayi.mp4 (43 sn)
+Başlık: Ormanda boz ayı çıktı: kaçar mısın, ölü taklidi mi yaparsın? #shorts
+Açıklama: Çoğu kişi koşar ya da ağaca çıkar. İkisi de yanlış. Sen ne yapardın?
+Bilgi kaynağı: ABD Milli Parklar Servisi (NPS) "Staying Safe Around Bears" önerileri.
+Görsel kaynakları: "Eurasian brown bear (Ursus arctos arctos) female 1" (Wikimedia Commons, CC BY-SA 4.0); "Turkey Creek Trail (39353744371)" (Wikimedia Commons, CC0).

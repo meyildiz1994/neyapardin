@@ -110,6 +110,7 @@ with sync_playwright() as pw:
                 left = max(0.0, T_REV - g); clock = f"0:{int(np.ceil(left)):02d}"; prog = left / T_REV
             else:
                 clock = "0:00"; prog = 0
+            if b.get("end"): clock = "?"  # son beat: sayaç değil soru işareti
             shake = 10 * max(0, 1 - t / 0.35) if (i == R) else 0
             pg.evaluate(f"setT({t},{g},'{clock}',{prog},{shake})")
             pg.screenshot(path=f"{W}/fr/{n:05d}.jpg", type="jpeg", quality=90); n += 1
