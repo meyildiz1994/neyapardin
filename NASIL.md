@@ -32,3 +32,13 @@ Wikimedia Commons (kamu malı / CC). Bulut IP'sinden yavaş: istekler arasında 
 
 ## Deneme Short'ları (4 Ara 2026)
 `deneme-shorts/`: 01 asansör (38 sn), 02 suya düşen araba (40 sn), 03 deprem (43 sn). Henüz yüklenmedi; yeni kanal açılınca Metricool ile (ücretsiz plan ikinci kanalı kabul ediyor mu, kontrol edilecek).
+
+## Final Inventory'den dersler (Emre, 4 Ara 2026)
+1. İlk 3 saniye her şey: ilk karede hareket/insan/olay ve soru; boş manzara ya da duran görsel yok.
+2. İlk cümle rakam ya da şok durum ("Asansörün halatı koptu. 3 saniyen var."). Yavaş açılış 30-60 izlenmede kalıyor.
+3. Kanca sert ama dürüst: cevap videoda mutlaka verilsin.
+4. Ritim kesilmesin: sabit yayın takvimi, boşluk yok (9 günlük boşluk izlenmeyi düşürdü).
+5. Tutan konuya yüklen: her hafta hangi Short tuttu bak, benzerini üret.
+6. Sonda tek eylem: "Sen ne yapardın? Yorumlara yaz."
+7. Sayaç ve "vuuş" gibi efekt yok; sade kurgu.
+8. Metricool ücretsiz planın aylık limiti var; günde 1'den fazla zamanlarken limiti hesapla.
