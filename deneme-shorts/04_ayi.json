@@ -1,0 +1,64 @@
+{
+ "id": "04_ayi",
+ "case": "NE YAPARDIN? #4",
+ "reveal": 3,
+ "beats": [
+  {
+   "say": "Ormanda yürürken karşına bir boz ayı çıktı. Kaçar mısın, ölü taklidi mi yaparsın?",
+   "show": "KAÇ MI, ÖLÜ TAKLİDİ Mİ?",
+   "red": "KAÇ",
+   "img": "img/ayi.jpg"
+  },
+  {
+   "say": "Çoğumuzun içgüdüsü koşmak ya da bir ağaca tırmanmak.",
+   "show": "KOŞ? AĞACA ÇIK?"
+  },
+  {
+   "say": "Sence hangisi seni kurtarır?",
+   "show": "SENCE?"
+  },
+  {
+   "say": "İkisi de değil. Asla koşma.",
+   "show": "ASLA KOŞMA",
+   "big": true
+  },
+  {
+   "say": "Boz ayı saatte elli kilometreye kadar koşabilir. Kaçan şey ona av gibi görünür.",
+   "show": "SAATTE 50 KM",
+   "red": "50 KM",
+   "cap": "Boz ayı saatte 50 km'ye kadar koşabilir. Kaçan şey ona av gibi görünür."
+  },
+  {
+   "say": "Ağaca çıkmak da kurtarmaz. Boz ayı da tırmanabilir.",
+   "show": "AĞAÇ DA KURTARMAZ",
+   "red": "KURTARMAZ"
+  },
+  {
+   "say": "Doğrusu şu: sakin bir sesle konuş, kollarını yavaşça salla ve yan yan, yavaşça geri çekil.",
+   "show": "SAKİN • YAVAŞ • GERİ",
+   "red": "GERİ",
+   "img": "img/orman.jpg"
+  },
+  {
+   "say": "Boz ayı yine de saldırırsa yüzüstü yat, ellerini enseni kapatacak şekilde kenetle ve kıpırdama.",
+   "show": "YÜZÜSTÜ YAT, ENSENİ KORU",
+   "red": "ENSENİ"
+  },
+  {
+   "say": "Sen o anda sakin kalabilir miydin? Yorumlara yaz.",
+   "show": "SEN SAKİN KALIR MIYDIN?",
+   "end": true
+  }
+ ],
+ "baslar": [
+  0.0,
+  5.42,
+  9.45,
+  11.46,
+  14.34,
+  20.43,
+  24.07,
+  30.5,
+  36.12
+ ]
+}

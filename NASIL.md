@@ -27,6 +27,21 @@ Türkçe, Shorts odaklı ikinci kanal (Final Inventory'den ayrı). Format: bir h
    Gerekenler: `pip install playwright==1.63.0 soundfile numpy`, ffmpeg, Chromium (`/opt/pw-browsers/...`). Yazı tipleri `fonts/` içinde.
 5. Yükleme metni ve görsel kaynakları için `deneme-shorts/YUKLEME.md` örneğine bak. CC BY / BY-SA görsellerin kaynağı açıklamaya yazılmalı.
 
+## Uzun video (haftada 1, yatay 1920x1080)
+Plan, takvim ve bütçe: [uzun/PLAN.md](uzun/PLAN.md). Kısaca: Pzt-Cum 5 Short, cumartesi o 5 sorunun derlemesi + her birine "derin" kısım (yanlış nereden çıktı, gerçek olay, adım adım liste, kaynak). Short'un kendi sesi yeniden kullanılır; ElevenLabs'e yalnızca yeni anlatım gider. Uzun video YouTube Studio'dan zamanlanır (Metricool ücretsiz plan ayda 20 yayın).
+
+Araç: `araclar/ny_uzun.py`. Örnek: `uzun/u01_ilk5.json`.
+- JSON: `giris` (beat listesi), `bolumler` (her biri `ad`, `kaynak`, `short` + `short_ses` ya da Short yoksa `beats` + `reveal`, ve `derin`), `kapanis`. Beat alanları ny_short.py ile aynı; ek olarak `adimlar` (numaralı liste, madde başı ~1,8 sn ekranda kalır) ve `sure` (sessiz beat).
+- Short'un sondaki "Yorumlara yaz" beat'i uzun videoda atlanır; tek çağrı kapanışta ("5'te kaç? Yorumlara yaz").
+- Bölüm kartları ("SORU 2"), üst etiket, köşede kaynak ve son 20 sn bitiş ekranı boşluğu otomatik.
+
+Üretim (JSON'un klasöründen, workdir mutlak yol):
+1. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd --metin > metin.txt` yeni anlatımı ve kredi tahminini verir. Metni ElevenLabs'te tek seferde üret (Doga, multilingual v2).
+2. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd /mutlak/ses.mp3 --metin` sesi sessizliklere ve metin uzunluklarına göre `wd/yeni/` içine otomatik böler (ya da kelime zamanların varsa `split.py` ile elle).
+3. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd /mutlak/u01.mp4` render eder ve `u01.bolumler.txt` (YouTube bölümleri) yazar. Short sesleri Short JSON'undaki `baslar` listesiyle bölünür. **Yeni bir Short üretirken split.py'ye verdiğin başlangıçları o Short'un JSON'una `"baslar": [...]` olarak yaz** (ny_short.py bu alanı yok sayar); yoksa sessizliklerden tahmin edilir ve yanılabilir.
+   - `--onizleme`: yeni ses yoksa o beat'leri sessiz, tahmini süreyle çizer (kredi harcamadan görüntü kontrolü). `--bolum 2`: yalnızca giriş + 2. bölüm. `--is 4`: paralel tarayıcı.
+4. Yükleme metni ve thumbnail istemleri: `uzun/u01_YUKLEME.md` örneği.
+
 ## Görseller
 Wikimedia Commons (kamu malı / CC). Bulut IP'sinden yavaş: istekler arasında ~25-45 sn bekle, orijinal değil `.../thumb/.../1280px-...` adresini iste, User-Agent'a iletişim URL'si koy. Openverse API bulut ortamından kapalı.
 

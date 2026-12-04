@@ -1,0 +1,97 @@
+{
+ "id": "u01_ilk5",
+ "baslik": "5 durum, 5 karar: kaçında hayatta kalırdın?",
+ "giris": [
+  {"say": "Asansörün halatı koptu, araban suya düştü, yer sallanıyor.",
+   "show": "3 SANİYEN VAR", "red": "3 SANİYEN", "img": "../deneme-shorts/img/shaft.jpg"},
+  {"say": "Bu videoda beş durum var. Her birinde cevaptan önce sen karar ver ve puanını tut.",
+   "show": "5 DURUM, 5 KARAR", "red": "5 KARAR"},
+  {"say": "Cevapların bazısı seni şaşırtacak. Bakalım sen kaçını bileceksin.",
+   "show": "KAÇINI BİLECEKSİN?"}
+ ],
+ "bolumler": [
+  {"ad": "Asansör düşüyor", "kaynak": "Elevator Escalator Safety Foundation; Guinness Dünya Rekorları",
+   "short": "../deneme-shorts/01_asansor.json", "short_ses": "../deneme-shorts/ses/01.mp3",
+   "derin": [
+    {"say": "Peki halatlar gerçekten kopsa ne olur? Bunun gerçek bir örneği var.",
+     "show": "GERÇEK BİR ÖRNEK"},
+    {"say": "Bin dokuz yüz kırk beşte bir bombardıman uçağı Empire State binasına çarptı. Asansör görevlisi Betty Lou Oliver'ın kabininin halatları koptu.",
+     "cap": "1945'te bir bombardıman uçağı Empire State binasına çarptı. Asansör görevlisi Betty Lou Oliver'ın kabininin halatları koptu.",
+     "show": "1945: EMPIRE STATE", "red": "1945"},
+    {"say": "Kabin yetmiş beş kat düştü ve Betty hayatta kaldı. Bu, kayıtlara geçen en uzun asansör düşüşü.",
+     "cap": "Kabin 75 kat düştü ve Betty hayatta kaldı. Bu, kayıtlara geçen en uzun asansör düşüşü.",
+     "show": "75 KAT DÜŞTÜ, YAŞADI", "red": "YAŞADI"},
+    {"say": "Asıl sık yaşanan şey düşmek değil, mahsur kalmak. O an yapman gerekenler şunlar.",
+     "show": "ASANSÖRDE MAHSUR KALIRSAN",
+     "adimlar": ["Alarm ya da acil çağrı düğmesine bas", "Telefonla yardım iste, yerini söyle", "Kapıyı zorlama, tavandan çıkmaya çalışma", "Sakin bekle: kabin havasız kalmaz"]}
+   ]},
+  {"ad": "Araba suya düştü", "kaynak": "Prof. Gordon Giesbrecht, Manitoba Üniversitesi",
+   "short": "../deneme-shorts/02_araba_suda.json", "short_ses": "../deneme-shorts/ses/02.mp3",
+   "derin": [
+    {"say": "Bu kural Kanadalı bir profesörün denemelerinden çıktı. Gordon Giesbrecht arabaları bilerek suya batırıp ölçtü.",
+     "show": "KEMER, CAM, ÇOCUKLAR, DIŞARI", "red": "CAM"},
+    {"say": "Bulgusu şu: araba batmadan önce yaklaşık bir dakika yüzer. Kurtulma şansın en yüksek olan an budur.",
+     "show": "İLK 1 DAKİKA EN DEĞERLİ", "red": "İLK 1 DAKİKA"},
+    {"say": "Bir uyarı daha: bazı yeni arabalarda yan camlar da lamine. Kendi aracının camını bugünden öğren.",
+     "show": "SENİN ARABANIN CAMI HANGİSİ?", "red": "HANGİSİ"},
+    {"say": "Hazırlık için yapman gerekenler.",
+     "show": "ŞİMDİDEN HAZIRLAN",
+     "adimlar": ["Cam kırıcı ve kemer kesiciyi elinin altında tut, torpidoda değil", "Batarken önce kemeri çöz, sonra camı aç", "Çocukları önce, en büyükten başlayarak çıkar", "Dışarı çıkınca aracın üstüne değil, kıyıya yüz"]}
+   ]},
+  {"ad": "Deprem başladı", "kaynak": "AFAD",
+   "short": "../deneme-shorts/03_deprem.json", "short_ses": "../deneme-shorts/ses/03.mp3",
+   "derin": [
+    {"say": "Kapı eşiği fikri nereden çıktı? Eski kerpiç evlerin yıkıldığı depremlerden sonra ayakta kalan tek şey bazen kapı kasasıydı.",
+     "show": "KAPI EŞİĞİ EFSANESİ", "red": "EFSANESİ", "img": "../deneme-shorts/img/hatay.jpg"},
+    {"say": "Fotoğraflar yayıldı, öğüt kaldı. Ama betonarme bir binada kapı kasası daha sağlam değil.",
+     "show": "BETONARMEDE GEÇERSİZ", "red": "GEÇERSİZ"},
+    {"say": "Afad'ın sarsıntı sırasındaki önerisi çok net.",
+     "cap": "AFAD'ın sarsıntı sırasındaki önerisi çok net.",
+     "show": "ÇÖK, KAPAN, TUTUN",
+     "adimlar": ["Çök: sağlam bir masanın yanına ya da altına", "Kapan: başını ve enseni kollarınla koru", "Tutun: sarsıntı bitene kadar tutun, yerinden kalkma", "Sonra: asansör değil merdiven; gaz ve elektriği kapat"], "img": "../deneme-shorts/img/drop.jpg"}
+   ]},
+  {"ad": "Ormanda ayı", "kaynak": "ABD Milli Parklar Servisi (NPS)",
+   "short": "../deneme-shorts/04_ayi.json", "short_ses": "../deneme-shorts/ses/04.mp3",
+   "derin": [
+    {"say": "Türkiye'de yaşayan tek ayı türü boz ayı. En çok Karadeniz ve Doğu Anadolu ormanlarında görülür.",
+     "show": "TÜRKİYE'DE: BOZ AYI", "red": "BOZ AYI"},
+    {"say": "Ölü taklidi yalnızca ayı sana saldırırsa işe yarar. Ayı seni sadece izliyorsa yatma, yavaşça uzaklaş.",
+     "show": "ÖLÜ TAKLİDİ NE ZAMAN?", "red": "NE ZAMAN?"},
+    {"say": "Saldırı uzun sürerse ya da ayı seni yemeye çalışıyorsa, artık karşı koy. Yüzüne, burnuna vur.",
+     "show": "UZARSA: KARŞI KOY", "red": "KARŞI KOY"},
+    {"say": "Ormana çıkmadan önce bilmen gerekenler.",
+     "show": "ORMANA ÇIKMADAN",
+     "adimlar": ["Gürültülü yürü, ayıyı şaşırtma", "Yiyeceği açıkta bırakma", "Yavru ayıya asla yaklaşma", "Mümkünse ayı spreyi taşı"]}
+   ]},
+  {"ad": "Sobalı oda", "kaynak": "T.C. Sağlık Bakanlığı",
+   "reveal": 3,
+   "beats": [
+    {"say": "Sobalı odadasın. Başın ağrıyor, miden bulanıyor, uyku bastırıyor.",
+     "show": "BAŞ AĞRISI + UYKU", "red": "UYKU"},
+    {"say": "Yorgunluktur deyip yatar mısın?",
+     "show": "UYUR MUSUN?", "red": "UYUR"},
+    {"say": "Bir saniye düşün.",
+     "show": "SENCE?"},
+    {"say": "Hayır. Hemen pencereyi aç ve dışarı çık.",
+     "show": "UYUMA", "big": true},
+    {"say": "Bunlar karbonmonoksit zehirlenmesinin ilk belirtileri. Bu gazın rengi de kokusu da yok.",
+     "show": "RENKSİZ, KOKUSUZ", "red": "KOKUSUZ"},
+    {"say": "Uyursan belirtileri fark edemezsin. Bu yüzden bu sessiz gaz her kış can alıyor.",
+     "show": "SESSİZ KATİL", "red": "SESSİZ"}
+   ],
+   "derin": [
+    {"say": "Belirtiler başladıysa yapman gerekenler.",
+     "show": "BELİRTİ VARSA",
+     "adimlar": ["Pencere ve kapıları aç", "Odadakilerle birlikte hemen dışarı çık", "112'yi ara", "Sobaya tekrar dokunmadan önce bacayı kontrol ettir"],
+     "cap": "Belirtiler başladıysa yapman gerekenler."},
+    {"say": "Ve en önemlisi: soba yanarken uyuma. Bir karbonmonoksit dedektörü birkaç yüz lira, bir hayat ise geri gelmiyor.",
+     "show": "SOBA YANARKEN UYUMA", "red": "UYUMA"}
+   ]}
+ ],
+ "kapanis": [
+  {"say": "Beş durumun hepsini gördün. Puanını say.",
+   "show": "PUANIN KAÇ?", "red": "KAÇ?"},
+  {"say": "Kaçını bildin? Beşte kaç? Yorumlara yaz.",
+   "show": "5'TE KAÇ? YORUMLARA YAZ", "red": "YORUMLARA YAZ"}
+ ]
+}
