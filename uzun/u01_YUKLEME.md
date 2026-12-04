@@ -1,7 +1,7 @@
 # u01: ilk uzun video (taslak, 4 Ara 2026)
 
 Önerilen yayın: **Cumartesi 12 Aralık 2026, 13:00**, 7-11 Aralık Short'larından (asansör, araba, deprem, ayı, soba) sonra.
-Durum: JSON hazır, derin kısımların sesi henüz üretilmedi (~2.100 ElevenLabs kredisi; Emre onayı bekliyor). Soba Short'u (#5) henüz yok; uzun videodaki soba bölümü Short'tan bağımsız yazıldı, Short yapılınca `short` alanına bağlanabilir.
+Durum: tam sesli render hazır (5,8 dk; yeni anlatım 2.111 kredi). Soba Short'u (#5) henüz yok; uzun videodaki soba bölümü Short'tan bağımsız yazıldı, Short yapılınca `short` alanına bağlanabilir.
 
 ## Başlık (biri seçilecek)
 1. 5 durum, 5 karar: kaçında hayatta kalırdın?
@@ -11,7 +11,13 @@ Durum: JSON hazır, derin kısımların sesi henüz üretilmedi (~2.100 ElevenLa
 ## Açıklama
 Asansörün halatı koptu, araban suya düştü, deprem başladı, ormanda ayı çıktı, sobalı odada başın ağrıyor. Her durumda cevaptan önce sen karar ver, puanını tut. Beşte kaç? Yorumlara yaz.
 
-(bölümler: render'ın yazdığı `u01_ilk5.bolumler.txt` buraya yapıştırılır)
+0:00 Giriş
+0:14 Soru 1: Asansör düşüyor
+1:20 Soru 2: Araba suya düştü
+2:27 Soru 3: Deprem başladı
+3:29 Soru 4: Ormanda ayı
+4:38 Soru 5: Sobalı oda
+5:20 Puanın kaç?
 
 Bilgi kaynakları: AFAD (çök-kapan-tutun); T.C. Sağlık Bakanlığı (karbonmonoksit); ABD Milli Parklar Servisi, "Staying Safe Around Bears"; Prof. Gordon Giesbrecht, Manitoba Üniversitesi (batan araçtan kurtulma); Guinness Dünya Rekorları, "Longest fall survived in a lift" (Betty Lou Oliver, 1945).
 Görsel kaynakları: "Water Tower Place Chicago elevator 1978 looking down" (Wikimedia Commons, CC BY-SA 4.0); "Elisha OTIS 1854 (cropped)" (kamu malı); "Flooding and submerged car at Teston Bridge on Christmas Day", geograph.org.uk 3789774 (CC BY-SA 2.0); "Hatay after the earthquake" (CC BY-SA 4.0); "Drop cover and hold (48914621658)" (CC BY 2.0); "Eurasian brown bear (Ursus arctos arctos) female 1" (CC BY-SA 4.0); "Turkey Creek Trail (39353744371)" (CC0).
