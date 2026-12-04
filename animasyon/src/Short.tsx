@@ -92,10 +92,11 @@ const words = (show: string, red?: string) => {
   return out;
 };
 
-const BeatText: React.FC<{b: Beat; accent: string}> = ({b, accent}) => {
+const BeatText: React.FC<{b: Beat; accent: string; first: boolean}> = ({b, accent, first}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const t = frame / fps;
+  // İlk beat: soru ilk karede tam görünür (ilk 3 saniye kuralı), animasyon beklemez.
+  const t = frame / fps + (first ? 5 : 0);
   const fs = b.show.length < 16 ? 150 : b.show.length < 26 ? 118 : 100;
   let body: React.ReactNode;
   if (b.big) {
@@ -159,7 +160,6 @@ export const Short: React.FC<ShortProps> = (p) => {
   const rv = p.beats[p.reveal];
   const tr = (frame - rv.from) / fps;
   const shake = tr >= 0 && tr < 0.35 ? 10 * (1 - tr / 0.35) : 0;
-  const flash = tr >= 0 && tr < 0.5 ? 0.55 * Math.exp(-tr * 9) : 0;
   return (
     <AbsoluteFill style={{background: '#07090C', overflow: 'hidden'}}>
       <style>{css(staticFile('fonts/fonts.css'))}</style>
@@ -174,14 +174,13 @@ export const Short: React.FC<ShortProps> = (p) => {
         </AbsoluteFill>
         <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,.25) 45%,rgba(0,0,0,.25) 62%,rgba(0,0,0,.7) 100%)'}} />
         <ThreeCanvas width={1080} height={1920} camera={{fov: 50, position: [0, 0, 10]}} gl={{antialias: true, alpha: true, preserveDrawingBuffer: true}} style={{position: 'absolute', inset: 0}}>
-          <Scene3D fx={cur.fx} revealFrame={rv.from} />
+          <Scene3D fx={cur.fx} revealFrame={rv.from} burst={!!p.burst} />
         </ThreeCanvas>
         <AbsoluteFill style={{background: 'radial-gradient(ellipse at center,rgba(0,0,0,0) 45%,rgba(0,0,0,.75) 100%)'}} />
-        <AbsoluteFill style={{background: '#FF2A2A', opacity: flash, mixBlendMode: 'screen'}} />
         <div className="case">{p.caseLabel}</div>
         {p.beats.map((b, i) => (
           <Sequence key={i} from={b.from} durationInFrames={b.frames}>
-            <BeatText b={b} accent={p.accent} />
+            <BeatText b={b} accent={p.accent} first={i === 0} />
           </Sequence>
         ))}
       </AbsoluteFill>

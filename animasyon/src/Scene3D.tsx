@@ -1,5 +1,5 @@
 // Three.js katmanı: derinlikli atmosfer parçacıkları (alan derinliği bulanıklığıyla),
-// hacimsel ışık huzmeleri ve CEVAP anında 3B patlama + şok dalgası.
+// hacimsel ışık huzmeleri ve isteğe bağlı CEVAP kıvılcımları. Bilerek sade: önceki kanalda gösterişli efektler tutmadı.
 import React, {useMemo} from 'react';
 import * as THREE from 'three';
 import {useThree} from '@react-three/fiber';
@@ -9,7 +9,7 @@ import type {Fx} from './types';
 
 type FxCfg = {n: number; color: string; vel: [number, number, number]; sway: number; size: [number, number]; alpha: number; flicker?: boolean};
 const FX: Record<Exclude<Fx, 'yok' | 'yagmur'>, FxCfg> = {
-  toz: {n: 520, color: '#FFE6C4', vel: [0.12, -0.18, 0], sway: 0.35, size: [3, 10], alpha: 0.5},
+  toz: {n: 420, color: '#FFE6C4', vel: [0.12, -0.18, 0], sway: 0.35, size: [3, 9], alpha: 0.4},
   kar: {n: 750, color: '#FFFFFF', vel: [0.2, -1.4, 0], sway: 0.6, size: [5, 14], alpha: 0.85},
   kabarcik: {n: 320, color: '#D4F1FF', vel: [0, 1.6, 0], sway: 0.25, size: [5, 16], alpha: 0.55},
   kul: {n: 380, color: '#FF9A3C', vel: [0.3, 1.0, 0], sway: 0.8, size: [2.5, 7], alpha: 0.95, flicker: true},
@@ -143,7 +143,7 @@ const Shafts: React.FC<{t: number; color: string}> = ({t, color}) => {
   );
 };
 
-// CEVAP anı: kameraya doğru savrulan kıvılcım/enkaz + genişleyen şok dalgası halkası.
+// CEVAP anı (isteğe bağlı, JSON'da "patlama": true): kameraya doğru savrulan ince kıvılcımlar.
 const Burst: React.FC<{t: number}> = ({t}) => {
   const N = 300;
   const base = useMemo(() => {
@@ -177,20 +177,15 @@ const Burst: React.FC<{t: number}> = ({t}) => {
     });
     p.needsUpdate = true; a.needsUpdate = true;
   });
-  const ring = Math.min(1, t / 0.7);
   return (
     <>
       <points geometry={red.g} material={mats[0]} frustumCulled={false} />
       <points geometry={white.g} material={mats[1]} frustumCulled={false} />
-      <mesh position={[0, 0.8, 1]} scale={1 + ring * 16}>
-        <ringGeometry args={[0.92, 1, 128]} />
-        <meshBasicMaterial color="#FF5A4A" transparent opacity={Math.max(0, 0.75 * (1 - ring))} depthWrite={false} blending={THREE.AdditiveBlending} />
-      </mesh>
     </>
   );
 };
 
-export const Scene3D: React.FC<{fx: Fx; revealFrame: number}> = ({fx, revealFrame}) => {
+export const Scene3D: React.FC<{fx: Fx; revealFrame: number; burst: boolean}> = ({fx, revealFrame, burst}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -202,7 +197,7 @@ export const Scene3D: React.FC<{fx: Fx; revealFrame: number}> = ({fx, revealFram
     <>
       {fx === 'yagmur' ? <Rain t={t} /> : fx !== 'yok' ? <Particles fx={fx} t={t} /> : null}
       {(fx === 'toz' || fx === 'kul') && <Shafts t={t} color={fx === 'kul' ? '#FFB070' : '#FFE9C8'} />}
-      <Burst t={(frame - revealFrame) / fps} />
+      {burst && <Burst t={(frame - revealFrame) / fps} />}
     </>
   );
 };

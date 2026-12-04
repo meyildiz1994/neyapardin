@@ -25,5 +25,6 @@ export type ShortProps = {
   accent: string;
   reveal: number; // CEVAP damgasının beat sırası
   totalFrames: number;
+  burst?: boolean; // CEVAP anında kıvılcım (varsayılan kapalı)
   beats: Beat[];
 };

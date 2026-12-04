@@ -1,7 +1,8 @@
 # 'Ne yapardın?' Short'u, Remotion + Three.js sürümü: json -> 1080x1920 mp4
 # ny_short.py ile aynı JSON'u ve aynı vNN.wav ses parçalarını kullanır; ny_short.py'ye dokunmaz.
 # Ek (isteğe bağlı) JSON alanları, ny_short.py bunları yok sayar:
-#   üst düzey: "fx": toz | yagmur | kar | kabarcik | kul | yok   (Three.js atmosferi, varsayılan "toz")
+#   üst düzey: "patlama": true  (CEVAP anında ince kıvılcımlar; varsayılan kapalı, sade kurgu daha iyi tuttu)
+#              "fx": toz | yagmur | kar | kabarcik | kul | yok   (Three.js atmosferi, varsayılan "toz")
 #   beat:      "clip": "klip/01_asansor_00.mp4"  (gerçekçi video klip; bir sonraki clip/img'e kadar sürer)
 #              "clip_prompt": "..."  (gemini_klip.py bu açıklamadan Veo klibi üretir ve "clip"i doldurur)
 #              "fx": beat'e özel atmosfer
@@ -67,7 +68,7 @@ for i, b in enumerate(B):
     bg = media(b["clip"], "clip") if b.get("clip") else media(b["img"], "img") if b.get("img") else None
     beats.append({"from": starts[i], "frames": frames[i], "show": b["show"], "red": b.get("red"), "cap": b.get("cap", b["say"]),
                   "big": bool(b.get("big")), "end": bool(b.get("end")), "bg": bg, "fx": b.get("fx", FX0)})
-props = {"id": S["id"], "caseLabel": S["case"], "accent": S.get("accent", "#F5C542"), "reveal": R, "totalFrames": TOTF, "beats": beats}
+props = {"id": S["id"], "caseLabel": S["case"], "accent": S.get("accent", "#F5C542"), "reveal": R, "totalFrames": TOTF, "burst": bool(S.get("patlama", False)), "beats": beats}
 json.dump(props, open(W + "/props.json", "w"), ensure_ascii=False, indent=1)
 
 # 3) görüntü: Remotion (Three.js WebGL dahil)
