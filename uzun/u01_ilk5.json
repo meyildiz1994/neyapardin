@@ -82,7 +82,7 @@
    "derin": [
     {"say": "Belirtiler başladıysa yapman gerekenler.",
      "show": "BELİRTİ VARSA",
-     "adimlar": ["Pencere ve kapıları aç", "Odadakilerle birlikte hemen dışarı çık", "Yüz on ikiyi ara", "Sobaya tekrar dokunmadan önce bacayı kontrol ettir"],
+     "adimlar": ["Pencere ve kapıları aç", "Odadakilerle birlikte hemen dışarı çık", "112'yi ara", "Sobaya tekrar dokunmadan önce bacayı kontrol ettir"],
      "cap": "Belirtiler başladıysa yapman gerekenler."},
     {"say": "Ve en önemlisi: soba yanarken uyuma. Bir karbonmonoksit dedektörü birkaç yüz lira, bir hayat ise geri gelmiyor.",
      "show": "SOBA YANARKEN UYUMA", "red": "UYUMA"}

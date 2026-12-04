@@ -3,7 +3,7 @@
 Emre: "Shorts'u haftada 1 uzun video ile destekleyelim."
 
 ## Format: "Haftanın 5 sorusu"
-Her cumartesi, o hafta yayınlanan 5 Short'un yatay (1920x1080) derlemesi, her birine Short'ta sığmayan bir "derin" kısım eklenerek. Hedef süre 7-9 dk.
+Her cumartesi, o hafta yayınlanan 5 Short'un yatay (1920x1080) derlemesi, her birine Short'ta sığmayan bir "derin" kısım eklenerek. Hedef süre 6-9 dk (u01 önizlemesi: 5,6 dk; derin kısımlar uzatılarak 8 dk üstüne çıkılabilir, YouTube ara reklamı 8 dk üstünde açılıyor).
 
 | Bölüm | Süre | İçerik |
 |---|---|---|
