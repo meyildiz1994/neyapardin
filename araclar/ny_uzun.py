@@ -17,7 +17,8 @@
 #  beat alanları ny_short.py ile aynı (say, show, red, cap, big, img) + uzun videoya özel:
 #    "adimlar": ["...", "..."]  numaralı liste (sırayla belirir), "sure": 2.5 (sessiz beat, say yok)
 # Ses: yeni anlatımı ElevenLabs'te --metin çıktısıyla TEK seferde üret, split.py ile workdir/yeni/ içine böl.
-#      Short sesleri workdir/sNN/ içine sessizliklerden otomatik bölünür (beat sayısı tutmazsa bolum'e "baslar": [sn...] yaz).
+#      Short sesleri workdir/sNN/ içine bölünür: Short JSON'undaki "baslar" (split.py'ye verilen başlangıçlar) varsa o kullanılır,
+#      yoksa sessizliklerden otomatik bulunur (yanılabilir; Short üretirken baslar'ı JSON'a yazmak en sağlamı).
 import sys, os, json, html as H, subprocess, argparse, re, shutil
 import numpy as np, soundfile as sf
 from concurrent.futures import ThreadPoolExecutor
@@ -51,7 +52,7 @@ for k, bo in enumerate(S["bolumler"]):
         bb = [dict(x) for x in sj["beats"] if not x.get("end")]
         for x in bb:
             if x.get("img") and not os.path.isabs(x["img"]): x["img"] = os.path.join(sdir, x["img"])
-        bo["_n"] = len(sj["beats"])
+        bo["_say"] = [x["say"] for x in sj["beats"]]; bo.setdefault("baslar", sj.get("baslar"))
         for i, x in enumerate(bb): add(x, ("short", k, i), ust, "", i == sj["reveal"], k)
     else:
         for i, x in enumerate(bo["beats"]): add_new(x, ust, "", i == bo.get("reveal", -1), k)
@@ -61,11 +62,10 @@ for k, bo in enumerate(S["bolumler"]):
 KAP = len(seq)
 for b in S.get("kapanis", []): add_new(b, "")
 
-if A.metin:
+if A.metin and not (A.out or "").endswith(".mp3"):
     t = "\n\n".join(yeni); print(t); print(f"\n--- {len(yeni)} beat, {len(t)} karakter ≈ {len(t)} ElevenLabs kredisi (multilingual v2), ~{len(t)/14/60:.1f} dk ---", file=sys.stderr)
     sys.exit()
 if not A.out: sys.exit("çıktı yolu gerekli")
-os.makedirs(W + "/fr", exist_ok=True)
 
 # --- 2) ses ---
 def load(f):
@@ -74,18 +74,36 @@ def load(f):
     if sr != SR:
         x = np.interp(np.arange(int(len(x) * SR / sr)) * sr / SR, np.arange(len(x)), x).astype(np.float32)
     return x
-def auto_split(mp3, n, wdir, baslar=None):
+def auto_split(mp3, texts, wdir, baslar=None):
+    # Short'un tek parça sesini beat'lere böler: sessizlikleri aday kesim noktası alır, her beat'in süresi
+    # metin uzunluğuyla orantılı olacak ve kesimler uzun sessizliklere düşecek şekilde dinamik programlamayla seçer.
     os.makedirs(wdir, exist_ok=True)
     if not baslar:
-        r = subprocess.run(["ffmpeg", "-i", mp3, "-af", "silencedetect=n=-40dB:d=0.12", "-f", "null", "-"], capture_output=True, text=True).stderr
+        r = subprocess.run(["ffmpeg", "-i", mp3, "-af", "silencedetect=n=-40dB:d=0.2", "-f", "null", "-"], capture_output=True, text=True).stderr
         st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r)]; en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
-        gaps = [(e - s, (s + e) / 2) for s, e in zip(st, en) if s > 0.3]
-        if len(gaps) < n - 1: sys.exit(f"{mp3}: {n} beat için yeterli sessizlik yok; bolum'e 'baslar' yaz")
-        cuts = sorted(m for _, m in sorted(gaps, reverse=True)[:n - 1]); baslar = [0.0] + cuts
+        T = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3], capture_output=True, text=True).stdout)
+        pts = [(0.0, 0.0)] + [((a + b) / 2, b - a) for a, b in zip(st, en) if a > 0.3 and b < T - 0.1] + [(T, 0.0)]
+        L = [len(t) for t in texts]; n = len(L); m = len(pts); rate = T / sum(L)
+        if m - 2 < n - 1: sys.exit(f"{mp3}: {n} beat için yeterli sessizlik yok; bolum'e 'baslar' yaz")
+        INF = 1e18; dp = [[INF] * m for _ in range(n + 1)]; bk = [[0] * m for _ in range(n + 1)]; dp[0][0] = 0
+        for k in range(1, n + 1):
+            for j in range(1, m):
+                if (k < n) == (j == m - 1): continue
+                for i in range(j):
+                    if dp[k - 1][i] >= INF: continue
+                    e = L[k - 1] * rate; c = dp[k - 1][i] + (pts[j][0] - pts[i][0] - e) ** 2 / e - 3 * pts[j][1]
+                    if c < dp[k][j]: dp[k][j] = c; bk[k][j] = i
+        j = m - 1; baslar = []
+        for k in range(n, 0, -1): j = bk[k][j]; baslar.append(pts[j][0])
+        baslar = baslar[::-1]
     subprocess.run(["python3", D + "/split.py", mp3, wdir] + [str(x) for x in baslar], check=True, capture_output=True)
+    return baslar
+if A.metin:  # --metin ses.mp3: ElevenLabs'ten gelen yeni anlatımı workdir/yeni/ içine otomatik böl
+    print("başlangıçlar:", " ".join(f"{x:.2f}" for x in auto_split(A.out, yeni, W + "/yeni"))); sys.exit()
+os.makedirs(W + "/fr", exist_ok=True)
 for k, bo in enumerate(S["bolumler"]):
     if bo.get("short") and not os.path.exists(f"{W}/s{k:02d}/v00.wav"):
-        auto_split(os.path.join(SPEC_DIR, bo["short_ses"]), bo["_n"], f"{W}/s{k:02d}", bo.get("baslar"))
+        auto_split(os.path.join(SPEC_DIR, bo["short_ses"]), bo["_say"], f"{W}/s{k:02d}", bo.get("baslar"))
 aud = []; durs = []
 for i, it in enumerate(seq):
     b = it["b"]; src = it["src"]

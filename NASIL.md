@@ -37,8 +37,8 @@ Araç: `araclar/ny_uzun.py`. Örnek: `uzun/u01_ilk5.json`.
 
 Üretim (JSON'un klasöründen, workdir mutlak yol):
 1. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd --metin > metin.txt` yeni anlatımı ve kredi tahminini verir. Metni ElevenLabs'te tek seferde üret (Doga, multilingual v2).
-2. `python3 ../araclar/split.py ses.mp3 /mutlak/wd/yeni <beat başlangıçları...>` (sıra `--metin` çıktısındaki sırayla aynı).
-3. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd /mutlak/u01.mp4` render eder ve `u01.bolumler.txt` (YouTube bölümleri) yazar. Short sesleri sessizliklerden otomatik bölünür; tutmazsa bölüme `"baslar": [sn, ...]` yaz.
+2. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd /mutlak/ses.mp3 --metin` sesi sessizliklere ve metin uzunluklarına göre `wd/yeni/` içine otomatik böler (ya da kelime zamanların varsa `split.py` ile elle).
+3. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd /mutlak/u01.mp4` render eder ve `u01.bolumler.txt` (YouTube bölümleri) yazar. Short sesleri Short JSON'undaki `baslar` listesiyle bölünür. **Yeni bir Short üretirken split.py'ye verdiğin başlangıçları o Short'un JSON'una `"baslar": [...]` olarak yaz** (ny_short.py bu alanı yok sayar); yoksa sessizliklerden tahmin edilir ve yanılabilir.
    - `--onizleme`: yeni ses yoksa o beat'leri sessiz, tahmini süreyle çizer (kredi harcamadan görüntü kontrolü). `--bolum 2`: yalnızca giriş + 2. bölüm. `--is 4`: paralel tarayıcı.
 4. Yükleme metni ve thumbnail istemleri: `uzun/u01_YUKLEME.md` örneği.
 
