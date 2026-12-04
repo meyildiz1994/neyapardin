@@ -42,3 +42,7 @@ Wikimedia Commons (kamu malı / CC). Bulut IP'sinden yavaş: istekler arasında 
 6. Sonda tek eylem: "Sen ne yapardın? Yorumlara yaz."
 7. Sayaç ve "vuuş" gibi efekt yok; sade kurgu.
 8. Metricool ücretsiz planın aylık limiti var; günde 1'den fazla zamanlarken limiti hesapla.
+
+## Thumbnail A/B (Emre, 4 Ara 2026)
+Her Short için ChatGPT'de 3 thumbnail varyantı üret, 2'sini seç ve YouTube'a yüklerken çıkan "Test et ve karşılaştır" (A/B) adımına ikisini birden koy. Dürüst kanca kuralı geçerli: videoda söylenmeyen bir şeyi vaat eden varyant seçilmez.
+Short #4 (boz ayı): A "KAÇ MI?" ve C "HANGİSİ?" seçildi (B "KOŞARSAN ÖLÜRSÜN?" videodan sert olduğu için elendi). ChatGPT sohbeti: "Thumbnail Tasarımı Talebi".
