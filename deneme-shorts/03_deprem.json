@@ -1,0 +1,53 @@
+{
+ "id": "03_deprem",
+ "case": "NE YAPARDIN? #3",
+ "reveal": 3,
+ "beats": [
+  {
+   "say": "Deprem başladı. Kapı eşiğine mi koşarsın, masanın altına mı girersin?",
+   "show": "KAPI EŞİĞİ Mİ, MASA MI?",
+   "red": "KAPI EŞİĞİ",
+   "img": "img/hatay.jpg"
+  },
+  {
+   "say": "Çoğumuz en güvenli yerin kapı eşiği olduğunu duyarak büyüdük.",
+   "show": "EN GÜVENLİ YER?"
+  },
+  {
+   "say": "Peki bu doğru mu?",
+   "show": "SENCE?"
+  },
+  {
+   "say": "Hayır. Kapı eşiğine koşma.",
+   "show": "HAYIR",
+   "big": true
+  },
+  {
+   "say": "Bu öğüt eski kerpiç evlerden kalma. Modern binada kapı kasası duvardan daha sağlam değil.",
+   "show": "KASA DAHA SAĞLAM DEĞİL",
+   "red": "DEĞİL"
+  },
+  {
+   "say": "Üstelik sallanan kapı elini, yüzünü yaralayabilir.",
+   "show": "SALLANAN KAPI YARALAR",
+   "red": "YARALAR"
+  },
+  {
+   "say": "Afad'ın önerisi: çök, kapan, tutun. Sağlam bir masanın altına ya da yanına çök, başını ve enseni koru.",
+   "show": "ÇÖK • KAPAN • TUTUN",
+   "red": "ÇÖK",
+   "cap": "AFAD'ın önerisi: Çök, kapan, tutun. Sağlam bir masanın altına ya da yanına çök, başını ve enseni koru.",
+   "img": "img/drop.jpg"
+  },
+  {
+   "say": "Sarsıntı bitene kadar yerinden kalkma. Merdivene, asansöre, balkona koşma.",
+   "show": "MERDİVEN, ASANSÖR, BALKON: HAYIR",
+   "red": "HAYIR"
+  },
+  {
+   "say": "Evinde sağlam bir masa var mı? Yorumlara yaz.",
+   "show": "SENİN EVİNDE VAR MI?",
+   "end": true
+  }
+ ]
+}

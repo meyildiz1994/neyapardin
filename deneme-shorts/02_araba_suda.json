@@ -1,0 +1,52 @@
+{
+ "id": "02_araba_suda",
+ "case": "NE YAPARDIN? #2",
+ "reveal": 3,
+ "beats": [
+  {
+   "say": "Araban suya düştü. Bir otomobil genelde bir iki dakikada batar.",
+   "show": "1-2 DAKİKAN VAR",
+   "red": "1-2 DAKİKAN",
+   "img": "img/car.jpg"
+  },
+  {
+   "say": "Kapıyı mı zorlarsın, yüz on ikiyi mi ararsın, yoksa camı mı açarsın?",
+   "show": "KAPI? 112? CAM?",
+   "cap": "Kapıyı mı zorlarsın, 112'yi mi ararsın, yoksa camı mı açarsın?"
+  },
+  {
+   "say": "Doğru cevabı bilen çok az.",
+   "show": "SENCE?"
+  },
+  {
+   "say": "Camı aç. Hemen.",
+   "show": "CAMI AÇ!",
+   "big": true
+  },
+  {
+   "say": "Dışarıdaki su basıncı kapıyı kilitler. Çoğu insan kapıyla uğraşırken vakit kaybeder.",
+   "show": "KAPI AÇILMAZ",
+   "red": "AÇILMAZ"
+  },
+  {
+   "say": "Telefonla da vakit kaybetme. Önce çık, sonra ara.",
+   "show": "ÖNCE ÇIK, SONRA ARA",
+   "red": "ÖNCE ÇIK"
+  },
+  {
+   "say": "Kural şu: kemer, cam, çocuklar, dışarı.",
+   "show": "KEMER • CAM • ÇOCUK • DIŞARI",
+   "red": "CAM"
+  },
+  {
+   "say": "Cam açılmazsa ön camla uğraşma, lamine olduğu için kırılmaz. Yan camı kır.",
+   "show": "ÖN CAMI DEĞİL, YAN CAMI KIR",
+   "red": "YAN CAMI"
+  },
+  {
+   "say": "Sen ilk ne yapardın? Yorumlara yaz.",
+   "show": "SEN NE YAPARDIN?",
+   "end": true
+  }
+ ]
+}

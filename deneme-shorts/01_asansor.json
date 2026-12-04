@@ -1,0 +1,54 @@
+{
+ "id": "01_asansor",
+ "case": "NE YAPARDIN? #1",
+ "reveal": 3,
+ "beats": [
+  {
+   "say": "Asansörün halatı koptu ve on kat aşağı düşüyorsun.",
+   "show": "10 KAT DÜŞÜYORSUN",
+   "red": "10 KAT",
+   "img": "img/shaft.jpg"
+  },
+  {
+   "say": "Yere çarpmadan hemen önce zıplarsan kurtulur musun?",
+   "show": "ZIPLARSAN KURTULUR MUSUN?",
+   "red": "ZIPLARSAN"
+  },
+  {
+   "say": "Cevabı söylemeden önce bir saniye düşün.",
+   "show": "SENCE?"
+  },
+  {
+   "say": "Hayır. Zıplamak seni kurtarmaz.",
+   "show": "HAYIR",
+   "big": true
+  },
+  {
+   "say": "Çarpma anını tutturamazsın. Tuttursan bile hızın çok az düşer.",
+   "show": "HIZIN ÇOK AZ DÜŞER",
+   "red": "ÇOK AZ"
+  },
+  {
+   "say": "Ama asıl şaşırtıcı olan şu: modern asansörler zaten serbest düşmez.",
+   "show": "ASANSÖR SERBEST DÜŞMEZ",
+   "red": "DÜŞMEZ"
+  },
+  {
+   "say": "Bin sekiz yüz elli dörtte Elisha Otis, halatı herkesin önünde baltayla kestirdi. Emniyet freni rayları kavradı, kabin durdu.",
+   "show": "1854: EMNİYET FRENİ",
+   "red": "1854",
+   "cap": "1854'te Elisha Otis halatı herkesin önünde baltayla kestirdi. Emniyet freni rayları kavradı, kabin durdu.",
+   "img": "img/otis.jpg"
+  },
+  {
+   "say": "Bugün her asansörde birden fazla halat ve bu fren var.",
+   "show": "BİRDEN FAZLA HALAT + FREN",
+   "red": "FREN"
+  },
+  {
+   "say": "Sen olsan ne yapardın? Yorumlara yaz.",
+   "show": "SEN NE YAPARDIN?",
+   "end": true
+  }
+ ]
+}
