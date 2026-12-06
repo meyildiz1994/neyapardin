@@ -64,7 +64,7 @@ def media(rel, kind):
 
 HAS_CLIP = any(b.get("clip") for b in B)
 # Klipli Short'ta 3B parçacık yok: sade, sabit görüntü (Emre, 6 Ara)
-FX0 = S.get("fx", "yok" if HAS_CLIP else "toz")
+FX0 = S.get("fx", "yok")  # varsayılan sade: parçacık yok (Emre, 6 Ara)
 
 def klip_seridi():
     """Klipleri ffmpeg ile tek, kare-kesin bir arka plan videosuna dizer.
@@ -96,14 +96,14 @@ def klip_seridi():
     for x in parts: os.remove(x)
     return {"type": "clip", "src": f"_render/{S['id']}/arka.mp4", "clipDur": TOT + 1, "still": True}
 
-ARKA = klip_seridi() if HAS_CLIP else None
+ARKA = klip_seridi() if any(b.get("clip") or b.get("img") for b in B) else None  # her zaman tek parça arka plan
 beats = []
 for i, b in enumerate(B):
     if ARKA: bg = ARKA if i == 0 else None
     else: bg = media(b["clip"], "clip") if b.get("clip") else media(b["img"], "img") if b.get("img") else None
     beats.append({"from": starts[i], "frames": frames[i], "show": b["show"], "red": b.get("red"), "cap": b.get("cap", b["say"]),
                   "big": bool(b.get("big")), "end": bool(b.get("end")), "bg": bg, "fx": b.get("fx", FX0)})
-props = {"id": S["id"], "caseLabel": S["case"], "accent": S.get("accent", "#F5C542"), "reveal": R, "totalFrames": TOTF, "burst": bool(S.get("patlama", False)), "grain": not HAS_CLIP, "sade": HAS_CLIP, "beats": beats}
+props = {"id": S["id"], "caseLabel": S["case"], "accent": S.get("accent", "#F5C542"), "reveal": R, "totalFrames": TOTF, "burst": bool(S.get("patlama", False)), "grain": False, "sade": True, "beats": beats}
 json.dump(props, open(W + "/props.json", "w"), ensure_ascii=False, indent=1)
 
 # 3) görüntü: Remotion (Three.js WebGL dahil)
@@ -134,4 +134,13 @@ bed[i0:int((T_REV + 0.5) * sr2)] *= np.linspace(1, 0.3, len(bed[i0:int((T_REV + 
 mix = bed * 0.35 + sfx * 0.6; mix = mix / max(1e-6, np.abs(mix).max()) * 0.5
 sf.write(W + "/bed.wav", mix, sr2)
 subprocess.run(f"ffmpeg -loglevel error -y -i {W}/video.mp4 -i {W}/voice.wav -i {W}/bed.wav -filter_complex \"[1:a]aresample=48000,highpass=f=70,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-14:TP=-1.5:LRA=11,apad[n];[2:a]volume=0.5[s];[n][s]amix=inputs=2:duration=first:normalize=0[a]\" -map 0:v -map \"[a]\" -c:v copy -c:a aac -b:a 192k -t {TOT:.2f} -movflags +faststart {a.out}", shell=True, check=True)
+# 5) zorunlu kare kontrolü: tek/birkaç karelik kararma ya da parlama varsa çıktı REDDEDİLİR
+r = subprocess.run(["ffmpeg", "-i", a.out, "-vf", "signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"], capture_output=True, text=True).stderr
+y = [float(l.split("=")[1]) for l in r.split() if l.startswith("lavfi.signalstats.YAVG=")]
+kes = {s_ for s_ in starts}  # beat sınırları (yazı/sahne değişimi) meşru
+bad = [i for i in range(1, len(y) - 3) if i not in kes and abs(y[i] - y[i - 1]) > 3 and abs(y[i + 3] - y[i - 1]) < 1.5]
+if bad:
+    os.rename(a.out, a.out + ".BOZUK.mp4")
+    sys.exit(f"KARE HATASI: {len(bad)} anlık kararma/parlama (ilk kareler: {bad[:8]}). Çıktı {a.out}.BOZUK.mp4 olarak ayrıldı, YAYINLAMA.")
+print("kare kontrolü temiz:", len(y), "kare")
 print(S["id"], round(TOT, 1), "s, reveal at", round(T_REV, 1), "->", a.out)
