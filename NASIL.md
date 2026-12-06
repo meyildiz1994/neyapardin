@@ -27,6 +27,26 @@ Türkçe, Shorts odaklı ikinci kanal (Final Inventory'den ayrı). Format: bir h
    Gerekenler: `pip install playwright==1.63.0 soundfile numpy`, ffmpeg, Chromium (`/opt/pw-browsers/...`). Yazı tipleri `fonts/` içinde.
 5. Yükleme metni ve görsel kaynakları için `deneme-shorts/YUKLEME.md` örneğine bak. CC BY / BY-SA görsellerin kaynağı açıklamaya yazılmalı.
 
+## Animasyonlu sürüm: Remotion + Three.js + gerçekçi klipler (4 Ara 2026)
+`ny_short.py` aynen duruyor ve çalışıyor. Yeni Short'lar için `araclar/ny_remotion.py` aynı JSON'u ve aynı `vNN.wav` parçalarını kullanır; format kuralları aynı (üst etiket, kırmızı vurgu, CEVAP damgası, alt yazı, sayaç YOK, sonda "YORUMLARA YAZ").
+- **Remotion** (`animasyon/`): videoyu kare kare React ile çizer; beat'leri, geçişleri ve kinetik yazıyı yönetir, klipleri beat zamanlarına göre keser ve birleştirir.
+- **Three.js** (`animasyon/src/Scene3D.tsx`): derinlikli, hafif atmosfer parçacıkları (alan derinliği bulanıklığıyla) ve hacimsel ışık huzmeleri. Üstüne film greni ve renk düzeltmesi. Bilerek sade (önceki kanal dersi: sayaç ve gösterişli efekt tutmadı). CEVAP anı kıvılcımları varsayılan kapalı, JSON'da `"patlama": true` ile açılır.
+- **Kararma/titreme yasak (Emre, 6 Ara):** `ny_remotion.py` arka planı (klip ve fotoğraflar) önce ffmpeg ile tek parça videoya dizer; gren, parçacık, sarsıntı, kelime animasyonu varsayılan kapalı. Render sonunda her kare taranır, anlık kararma/parlama varsa çıktı `.BOZUK.mp4` diye ayrılır ve yayınlanmaz.
+- **İlk kare kuralı:** ilk beat'in sorusu ilk karede tam görünür, arka plan ilk kareden hareketli. İlk beat'e mümkünse olay/insan gösteren bir `clip` koy; ilk cümle rakam ya da şok durum olsun.
+- **Gerçekçi klipler (Gemini / Veo)**: beat'e `clip_prompt` yaz (İngilizce, sahneyi tarif et), `araclar/gemini_klip.py` dikey 9:16 Veo klibi üretip `klip/` altına kaydeder ve beat'e `clip` alanını yazar. Gerçekçilik/yazısızlık talimatı betik tarafından eklenir. Gemini API bulut ortamından kapalı: Mac'te `GEMINI_API_KEY` ile çalıştır. Alternatif: ElevenLabs'te Veo 3.1 Lite (klip başı ~2.400 kredi; Veo 3.1 Fast ~7.300).
+- Klip segmentten kısaysa en fazla %50 ağır çekime alınır, yine yetmezse döner. `clip` ve `img` bir sonraki `clip`/`img`'e kadar sürer, aralarında yumuşak geçiş var.
+- Yeni JSON alanları (ny_short.py yok sayar): üst düzey `fx` = `toz` (varsayılan) | `yagmur` | `kar` | `kabarcik` (su altı) | `kul` (yangın) | `yok`; beat'te `clip`, `clip_prompt`, `fx`.
+
+Kurulum (bir kez): `cd animasyon && npm ci` (Node 18+; Remotion kendi Chromium'unu indirir). Bireysel kullanımda Remotion ücretsiz.
+
+Üretim:
+1. JSON + ses + `split.py` adımları yukarıdaki gibi.
+2. (İsteğe bağlı) `cd deneme-shorts && python3 ../araclar/gemini_klip.py 04_x.json`
+3. `cd deneme-shorts && python3 ../araclar/ny_remotion.py 04_x.json /mutlak/workdir /mutlak/cikti.mp4`
+   - Mac'te varsayılan `--gl angle`; GPU'suz bulut sunucusunda `--gl swangle`.
+   - Önizleme: `--kare 60,400` yalnızca o karelerin PNG'sini çıkarır.
+   - Tasarımı canlı izlemek için: `cd animasyon && npx remotion studio` (önce bir render çalıştırıp `workdir/props.json`'u Studio'da props olarak yapıştır).
+
 ## Görseller
 Wikimedia Commons (kamu malı / CC). Bulut IP'sinden yavaş: istekler arasında ~25-45 sn bekle, orijinal değil `.../thumb/.../1280px-...` adresini iste, User-Agent'a iletişim URL'si koy. Openverse API bulut ortamından kapalı.
 
