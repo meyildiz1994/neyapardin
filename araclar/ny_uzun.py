@@ -138,8 +138,8 @@ FONTS = "file://" + os.path.abspath(D + "/../fonts/fonts.css")
 CSS = f"""@import url('{FONTS}');
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:1920px;height:1080px;overflow:hidden;background:#07090C;color:#EDEFF2}}
-#bg{{position:absolute;inset:-60px;background:radial-gradient(ellipse at 50% 40%,#1B2733 0%,#0B1016 55%,#050608 100%)}}
-#ph{{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:brightness(.4) saturate(.85)}}
+#bg{{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#263341 0%,#141B23 55%,#0B0D11 100%)}}
+#ph{{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:brightness(var(--b,.4)) saturate(.85)}}
 canvas{{position:absolute;inset:0}}
 .vig{{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%)}}
 .case{{position:absolute;top:56px;left:80px;font-family:'Courier Prime';font-weight:700;font-size:30px;letter-spacing:4px;color:#9AA7B4}}
@@ -167,13 +167,11 @@ const back=x=>{x=Math.min(Math.max(x,0),1);const c=1.9;return 1+(c+1)*Math.pow(x
 const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
 window.setT=function(t,g,dur){
   cx.clearRect(0,0,1920,1080);
-  P.forEach(p=>{const y=(p.y+g*p.v)%1140-30,x=(p.x+Math.sin(g*0.8+p.w)*30+g*20)%1960;cx.globalAlpha=0.07+p.r/32;cx.fillStyle='#E8EEF4';cx.beginPath();cx.arc(x,y,p.r,0,6.28);cx.fill()});
-  document.getElementById('bg').style.transform=`scale(${1.04+0.03*Math.sin(g/6)})`;
   const ph=document.getElementById('ph');if(ph)ph.style.transform=`translateX(${Math.sin(g/9)*30}px) scale(${1.05+t*0.012})`;
-  words.forEach((w,i)=>{const x=(t-0.05-i*0.09)/0.3;w.style.opacity=Math.min(Math.max(x*2,0),1);w.style.transform=`translateY(${(1-back(x))*-50}px) scale(${1+0.25*(1-ease(x))})`});
+  // sade: yazı beat başında hemen tam görünür (beliriş animasyonu parlaklığı oynatıyordu)
   if(stamp){const x=(t-0.1)/0.22;stamp.style.opacity=x<=0?0:Math.min(x*1.4,1);const sc=x<1?3-2*ease(x):1+0.06*Math.exp(-(x-1)*3)*Math.cos((x-1)*9);stamp.style.transform=`rotate(-6deg) scale(${sc})`}
   items.forEach((li,i)=>{const at=0.2+i*Math.max(0.6,(dur-1.2)/items.length);const x=(t-at)/0.35;li.style.opacity=Math.min(Math.max(x,0),1);li.style.transform=`translateX(${(1-ease(x))*-40}px)`});
-  if(kart){const x=t/0.4;kart.style.opacity=Math.min(x,1)*Math.min(Math.max((dur-t)/0.3,0),1);kart.style.transform=`scale(${1.08-0.08*ease(x)})`}
+  if(kart){kart.style.opacity=1}
 };
 """
 def hl(t, red):
@@ -186,6 +184,13 @@ for i, it in enumerate(seq):
     if b.get("kart") or i == KAP or it.get("ilk_derin"): cur = None  # yeni bölüm, derin kısım ve kapanış sade arka planla açılır  # yeni bölüm sade arka planla açılır
     if b.get("img"): cur = "file://" + os.path.abspath(b["img"] if os.path.isabs(b["img"]) else os.path.join(SPEC_DIR, b["img"]))
     IMG.append(cur)
+from PIL import Image, ImageStat
+_BR = {}
+def br(u):  # foto + yazı karesinin ortalama parlaklığı düz zeminle aynı kalsın
+    if u not in _BR:
+        m = ImageStat.Stat(Image.open(u[7:]).convert("L")).mean[0]
+        _BR[u] = round(min(0.55, max(0.2, S.get("foto_hedef", 37.0) / m)), 3)
+    return _BR[u]
 def page(i):
     it = seq[i]; b = it["b"]
     if b.get("kart"):
@@ -197,7 +202,7 @@ def page(i):
     else:
         s = b.get("show", ""); fs = 140 if len(s) < 16 else 112 if len(s) < 26 else 92 if len(s) < 40 else 76
         body = f'<div class="txt" style="font-size:{fs}px">{hl(s, b.get("red"))}</div>'
-    ph = f'<div id="ph" style="background-image:url({IMG[i]})"></div>' if IMG[i] else ''
+    ph = f'<div id="ph" style="--b:{br(IMG[i])};background-image:url({IMG[i]})"></div>' if IMG[i] else ''
     sub = "" if b.get("kart") or not b.get("say") else f'<div class="sub">{H.escape(b.get("cap", b["say"]))}</div>'
     src = f'<div class="src">Kaynak: {H.escape(it["kaynak"])}</div>' if it["kaynak"] else ""
     case = "" if b.get("kart") or not it["ust"] else f'<div class="case">{H.escape(it["ust"])}</div>'
@@ -220,6 +225,12 @@ if __name__ == "__main__":
     order = sorted(range(len(seq)), key=lambda i: -frames[i]); chunks = [[] for _ in range(A.isci)]; load_ = [0] * A.isci
     for i in order: k = load_.index(min(load_)); chunks[k].append(i); load_[k] += frames[i]
     with ThreadPoolExecutor(A.isci) as ex: list(ex.map(render, [c for c in chunks if c]))  # iş parçacığı başına ayrı tarayıcı
+    # beat geçişlerinde 8 karelik (~0,27 sn) yumuşak geçiş: içerik değişince parlaklık sertçe zıplamasın
+    from PIL import Image as _I
+    for i in range(1, len(seq)):
+        a = _I.open(f"{W}/fr/{F0[i] - 1:06d}.jpg"); K = min(8, frames[i])
+        for j in range(K):
+            fp = f"{W}/fr/{F0[i] + j:06d}.jpg"; _I.blend(a, _I.open(fp), (j + 1) / (K + 1)).save(fp, quality=88)
     subprocess.run(f"ffmpeg -loglevel error -y -framerate {FPS} -i {W}/fr/%06d.jpg -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p {W}/video.mp4", shell=True, check=True)
 
     # ses yatağı: kısık rüzgar + drone, her CEVAP anında yumuşak darbe (Short'larla aynı imza, daha kısık)
@@ -236,4 +247,14 @@ if __name__ == "__main__":
     mix = bed * 0.3 + sfx * 0.6; mix = mix / max(1e-6, np.abs(mix).max()) * 0.45
     sf.write(W + "/bed.wav", mix, sr2)
     subprocess.run(f"ffmpeg -loglevel error -y -i {W}/video.mp4 -i {W}/voice.wav -i {W}/bed.wav -filter_complex \"[1:a]aresample=48000,highpass=f=70,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-14:TP=-1.5:LRA=11,apad[n];[2:a]volume=0.45[s];[n][s]amix=inputs=2:duration=first:normalize=0[a]\" -map 0:v -map \"[a]\" -c:v copy -c:a aac -b:a 192k -t {TOT:.2f} -movflags +faststart {A.out}", shell=True, check=True)
+    # zorunlu kare kontrolü (Emre, 6 Ara: hiçbir videoda kararma/titreme yok):
+    # anlık kararma/parlama her yerde, beat sınırlarındaki büyük parlaklık sıçraması da hata sayılır
+    r = subprocess.run(["ffmpeg", "-i", A.out, "-vf", "signalstats,metadata=print:key=lavfi.signalstats.YAVG", "-f", "null", "-"], capture_output=True, text=True).stderr
+    y = [float(l.split("=")[1]) for l in r.split() if l.startswith("lavfi.signalstats.YAVG=")]
+    anlik = [i for i in range(1, len(y) - 3) if abs(y[i] - y[i - 1]) > 3 and abs(y[i + 3] - y[i - 1]) < 1.5]
+    sicrama = [i for i in range(1, len(y)) if abs(y[i] - y[i - 1]) > 6]
+    if anlik or sicrama:
+        os.rename(A.out, A.out + ".BOZUK.mp4")
+        sys.exit(f"KARE HATASI: {len(anlik)} anlık kararma/parlama, {len(sicrama)} sert parlaklık sıçraması (sn: {[round(i / FPS, 1) for i in (anlik + sicrama)[:10]]}). YAYINLAMA.")
+    print("kare kontrolü temiz:", len(y), "kare")
     print(S["id"], f"{TOT/60:.1f} dk,", len(seq), "beat; bölümler:", os.path.splitext(A.out)[0] + ".bolumler.txt")

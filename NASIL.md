@@ -34,6 +34,7 @@ Araç: `araclar/ny_uzun.py`. Örnek: `uzun/u01_ilk5.json`.
 - JSON: `giris` (beat listesi), `bolumler` (her biri `ad`, `kaynak`, `short` + `short_ses` ya da Short yoksa `beats` + `reveal`, ve `derin`), `kapanis`. Beat alanları ny_short.py ile aynı; ek olarak `adimlar` (numaralı liste, madde başı ~1,8 sn ekranda kalır) ve `sure` (sessiz beat).
 - Short'un sondaki "Yorumlara yaz" beat'i uzun videoda atlanır; tek çağrı kapanışta ("5'te kaç? Yorumlara yaz").
 - Bölüm kartları ("SORU 2"), üst etiket, köşede kaynak ve son 20 sn bitiş ekranı boşluğu otomatik.
+- **Kararma/titreme koruması (Emre, 6 Ara):** fotoğraf parlaklığı görselin ortalamasına göre düz zeminle eşitlenir (JSON'da `foto_hedef`, varsayılan 37), parçacık/salınım/yazı beliriş animasyonu yok, beat geçişleri 8 karelik yumuşak geçişle. Render sonunda kare taraması zorunlu: anlık kararma/parlama ya da sert parlaklık sıçraması varsa çıktı `.BOZUK.mp4` olur, yayınlanmaz.
 
 Üretim (JSON'un klasöründen, workdir mutlak yol):
 1. `python3 ../araclar/ny_uzun.py u01_ilk5.json /mutlak/wd --metin > metin.txt` yeni anlatımı ve kredi tahminini verir. Metni ElevenLabs'te tek seferde üret (Doga, multilingual v2).
