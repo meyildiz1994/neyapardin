@@ -38,7 +38,7 @@ const Background: React.FC<{seg: Seg; first: boolean}> = ({seg, first}) => {
   const k = frame / Math.max(1, len);
   const isClip = seg.bg.type === 'clip';
   // klipte hafif itme, fotoğrafta daha belirgin dolly + kayma (Ken Burns)
-  const sc = isClip ? 1.03 + 0.05 * k : 1.08 + 0.14 * k;
+  const sc = seg.bg.still ? 1 : isClip ? 1.03 + 0.05 * k : 1.08 + 0.14 * k;
   const tx = isClip ? 0 : Math.sin(frame / fps / 3) * 22;
   const style: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover'};
   let inner: React.ReactNode;
@@ -92,11 +92,12 @@ const words = (show: string, red?: string) => {
   return out;
 };
 
-const BeatText: React.FC<{b: Beat; accent: string; first: boolean}> = ({b, accent, first}) => {
+const BeatText: React.FC<{b: Beat; accent: string; first: boolean; sade: boolean}> = ({b, accent, first, sade}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   // İlk beat: soru ilk karede tam görünür (ilk 3 saniye kuralı), animasyon beklemez.
-  const t = frame / fps + (first ? 5 : 0);
+  // Sade modda animasyon yok: yazı beat'in ilk karesinden itibaren tam görünür, ekran boş kalmaz.
+  const t = frame / fps + (first || sade ? 5 : 0);
   const fs = b.show.length < 16 ? 150 : b.show.length < 26 ? 118 : 100;
   let body: React.ReactNode;
   if (b.big) {
@@ -159,7 +160,7 @@ export const Short: React.FC<ShortProps> = (p) => {
   const cur = [...p.beats].reverse().find((b) => frame >= b.from) ?? p.beats[0];
   const rv = p.beats[p.reveal];
   const tr = (frame - rv.from) / fps;
-  const shake = tr >= 0 && tr < 0.35 ? 10 * (1 - tr / 0.35) : 0;
+  const shake = !p.sade && tr >= 0 && tr < 0.35 ? 10 * (1 - tr / 0.35) : 0;
   return (
     <AbsoluteFill style={{background: '#07090C', overflow: 'hidden'}}>
       <style>{css(staticFile('fonts/fonts.css'))}</style>
@@ -180,11 +181,11 @@ export const Short: React.FC<ShortProps> = (p) => {
         <div className="case">{p.caseLabel}</div>
         {p.beats.map((b, i) => (
           <Sequence key={i} from={b.from} durationInFrames={b.frames}>
-            <BeatText b={b} accent={p.accent} first={i === 0} />
+            <BeatText b={b} accent={p.accent} first={i === 0} sade={!!p.sade} />
           </Sequence>
         ))}
       </AbsoluteFill>
-      <Grain />
+      {p.grain !== false && <Grain />}
     </AbsoluteFill>
   );
 };

@@ -62,13 +62,48 @@ def media(rel, kind):
     if kind == "clip": bg["clipDur"] = dur(src)
     return bg
 
-FX0 = S.get("fx", "toz")
+HAS_CLIP = any(b.get("clip") for b in B)
+# Klipli Short'ta 3B parçacık yok: sade, sabit görüntü (Emre, 6 Ara)
+FX0 = S.get("fx", "yok" if HAS_CLIP else "toz")
+
+def klip_seridi():
+    """Klipleri ffmpeg ile tek, kare-kesin bir arka plan videosuna dizer.
+    Her klip kendi bölümünü doldurur: kısaysa ağır çekime alınır (döngü/geri sarma yok), bölümler arası düz kesme.
+    Remotion'da video arama/döngü kaynaklı tek karelik kararmaları kökten önler."""
+    seg = []  # (başlangıç karesi, klip yolu)
+    for i, b in enumerate(B):
+        if b.get("clip") or b.get("img"):
+            seg.append((starts[i], b.get("clip") or b.get("img"), bool(b.get("clip"))))
+    if seg[0][0] != 0: seg[0] = (0,) + seg[0][1:]
+    parts = []
+    for k, (f0, rel, is_clip) in enumerate(seg):
+        f1 = seg[k + 1][0] if k + 1 < len(seg) else TOTF
+        n = f1 - f0; src = rel if os.path.isabs(rel) else os.path.join(SPEC_DIR, rel)
+        out = f"{RD}/seg{k:02d}.mp4"; sec = n / FPS
+        vf = "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
+        if is_clip:
+            d = dur(src); k_ = max(1.0, sec / d)  # gerekirse yavaşlat
+            vf = f"setpts={k_:.5f}*PTS,fps={FPS}," + vf
+            cmd = ["ffmpeg", "-loglevel", "error", "-y", "-i", src]
+        else:
+            vf = f"fps={FPS}," + vf
+            cmd = ["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", src]
+        vf += ",tpad=stop_mode=clone:stop=-1"
+        subprocess.run(cmd + ["-vf", vf, "-frames:v", str(n), "-an", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", out], check=True)
+        parts.append(out)
+    open(f"{RD}/liste.txt", "w").write("".join(f"file '{x}'\n" for x in parts))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{RD}/liste.txt", "-c", "copy", f"{RD}/arka.mp4"], check=True)
+    for x in parts: os.remove(x)
+    return {"type": "clip", "src": f"_render/{S['id']}/arka.mp4", "clipDur": TOT + 1, "still": True}
+
+ARKA = klip_seridi() if HAS_CLIP else None
 beats = []
 for i, b in enumerate(B):
-    bg = media(b["clip"], "clip") if b.get("clip") else media(b["img"], "img") if b.get("img") else None
+    if ARKA: bg = ARKA if i == 0 else None
+    else: bg = media(b["clip"], "clip") if b.get("clip") else media(b["img"], "img") if b.get("img") else None
     beats.append({"from": starts[i], "frames": frames[i], "show": b["show"], "red": b.get("red"), "cap": b.get("cap", b["say"]),
                   "big": bool(b.get("big")), "end": bool(b.get("end")), "bg": bg, "fx": b.get("fx", FX0)})
-props = {"id": S["id"], "caseLabel": S["case"], "accent": S.get("accent", "#F5C542"), "reveal": R, "totalFrames": TOTF, "burst": bool(S.get("patlama", False)), "beats": beats}
+props = {"id": S["id"], "caseLabel": S["case"], "accent": S.get("accent", "#F5C542"), "reveal": R, "totalFrames": TOTF, "burst": bool(S.get("patlama", False)), "grain": not HAS_CLIP, "sade": HAS_CLIP, "beats": beats}
 json.dump(props, open(W + "/props.json", "w"), ensure_ascii=False, indent=1)
 
 # 3) görüntü: Remotion (Three.js WebGL dahil)

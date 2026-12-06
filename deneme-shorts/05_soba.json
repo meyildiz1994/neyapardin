@@ -2,7 +2,6 @@
  "id": "05_soba",
  "case": "NE YAPARDIN? #5",
  "reveal": 3,
- "fx": "toz",
  "beats": [
   {
    "say": "Sobalı odadasın. Başın zonkluyor, gözlerin kapanıyor.",
