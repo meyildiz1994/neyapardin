@@ -1,0 +1,65 @@
+{
+ "id": "05_soba",
+ "case": "NE YAPARDIN? #5",
+ "reveal": 3,
+ "fx": "toz",
+ "beats": [
+  {
+   "say": "Sobalı odadasın. Başın zonkluyor, gözlerin kapanıyor.",
+   "show": "BAŞ AĞRISI + UYKU",
+   "red": "UYKU",
+   "clip": "klip/05_soba_00.mp4",
+   "clip_prompt": "Night, a small old Turkish apartment room heated by a black cast-iron coal stove with a metal flue pipe, faint orange glow. A tired young man in a wool sweater on a sofa beside the stove rubs his temples, eyelids heavy, slowly slumps sideways as if falling asleep. Thin haze, dim tungsten lamp, slow dolly in."
+  },
+  {
+   "say": "Yorgunluktur deyip uyur musun?",
+   "show": "UYUR MUSUN?",
+   "red": "UYUR"
+  },
+  {
+   "say": "Cevabı söylemeden önce bir saniye düşün.",
+   "show": "SENCE?"
+  },
+  {
+   "say": "Hayır. Sakın uyuma.",
+   "show": "UYUMA",
+   "big": true
+  },
+  {
+   "say": "Bunlar karbonmonoksit zehirlenmesinin ilk belirtileri olabilir. Bu gazın ne rengi var ne kokusu.",
+   "show": "RENGİ YOK, KOKUSU YOK",
+   "red": "KOKUSU YOK",
+   "clip": "klip/05_soba_04.mp4",
+   "clip_prompt": "Extreme close-up at night of an old black cast-iron coal stove: glowing embers, flue pipe joint leaking a thin, almost invisible grey haze drifting toward a blurred sleeping person. Slow rack focus."
+  },
+  {
+   "say": "Uyursan bir daha uyanamayabilirsin.",
+   "show": "UYANAMAYABİLİRSİN",
+   "red": "UYANAMAYABİLİRSİN"
+  },
+  {
+   "say": "Hemen pencereleri aç, odadan çık, temiz havaya çık ve yüz on ikiyi ara.",
+   "show": "PENCERE AÇ, DIŞARI ÇIK, 112",
+   "red": "112",
+   "cap": "Hemen pencereleri aç, odadan çık, temiz havaya çık ve 112'yi ara.",
+   "clip": "klip/05_soba_06.mp4",
+   "clip_prompt": "A dizzy young man staggers to the window of the stove-heated room, throws it wide open, cold night air rushes in, curtains blow, he leans out gasping for fresh air."
+  },
+  {
+   "say": "Baş ağrısı, baş dönmesi, bulantı ve uyku hali en sık belirtilerdir. Aynı odadaki herkes etkilenir.",
+   "show": "HERKES ETKİLENİR",
+   "red": "HERKES"
+  },
+  {
+   "say": "Sobayı yatmadan önce söndür. Kapağını kısıp öyle bırakma.",
+   "show": "YATMADAN SÖNDÜR",
+   "red": "SÖNDÜR"
+  },
+  {
+   "say": "Sen olsan ne yapardın? Yorumlara yaz.",
+   "show": "SEN NE YAPARDIN?",
+   "end": true
+  }
+ ],
+ "not": "Sahne kuralı (Emre, 5 Ara): az ve uzun sahne. 3 klip: 0-11 sn uyuyan adam, 11-20 sn soba/gaz, 20-38 sn pencere. Hızlı görüntü değişimi yok."
+}
