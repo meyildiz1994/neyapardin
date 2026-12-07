@@ -2,7 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 .env
-reels/*/
-!reels/.gitkeep
+reels/*/toon/
+reels/*/sound/
 *.blend
 *.blend1
