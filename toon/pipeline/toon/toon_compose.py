@@ -48,7 +48,7 @@ if not RANGE and JOBS > 1:
                            stdout=subprocess.PIPE, text=True) for i in range(JOBS)]
     bad = sum(int(p.communicate()[0].split()[-1]) for p in ps)
     lst = Path(f'{OUT}.parts.txt')
-    lst.write_text(''.join(f"file '{Path(p).resolve().as_posix()}'\n" for p in parts))
+    lst.write_text(''.join(f"file '{Path(p).resolve().as_posix()}'\n" for p in parts), encoding='utf-8')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', str(lst), *ASRC, '-map', '0:v', '-map', '1:a',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', f'{(S.LEN + STING) / FPS}', *TAGS, OUT], check=True)
     for p in parts + [lst]:
