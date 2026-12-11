@@ -20,7 +20,7 @@ Bina sağa sola sallanıyor, sen yataktasın.
 Aklından tek bir şey geçiyor: koş, dışarı çık!
 Kapı üç metre ötede. Merdivenler dört kat aşağıda.
 Sen ne yapardın?
-Koşma. Sarsıntı sırasında koşanlar, düşen eşyalar ve kırılan camlar yüzünden yaralanıyor. Merdivenler en çok çöken yerlerden biri.
+Koşma. Sarsıntı sırasında koşanlar, düşen eşyalar ve kırılan camlar yüzünden yaralanıyor. Sarsıntı sırasında merdiven ve asansör en tehlikeli yerlerdir.
 Doğrusu: çök, kapan, tutun. Yere çök, başını ve enseni kollarınla kapat, sağlam bir eşyaya tutun.
 Yataktaysan, yastığı başına bastır ve yatağın yanına, yere geç.
 Mert de öyle yapıyor. Yatağın dibine çöküyor, yastığı başına bastırıyor.
@@ -43,7 +43,7 @@ Telefonun feneri çok daha güvenli.
 Mert elini yavaşça kımıldatıyor. Telefon yanında, ekranı çatlak ama çalışıyor.
 Fenerini açıyor. Önünde kırk santimlik bir boşluk var. Üstünde bir beton kiriş.
 Ağzına toz doluyor, öksürüyor.
-İlk işi tişörtünü çekip ağzını ve burnunu kapatmak. Toz, ciğerlerin için yangın kadar tehlikeli.
+İlk işi tişörtünü çekip ağzını ve burnunu kapatmak. Toz ciğerlerine dolarsa nefes almak zorlaşır.
 Sonra kendine bakıyor. Kanayan bir yer var mı? Kolunda bir kesik. Bir bezle bastırıyor.
 Kıpırdamaya çalışıyor ama üstündeki taşlar oynuyor.
 Boş yere uğraşmak, enkazı üstüne çökertebilir.
@@ -83,7 +83,7 @@ Mert ilk yudumu alıyor. Hayatında içtiği en güzel su.
 Bir gün oldu.
 Karanlıkta zaman kayboluyor. Uyuyor, uyanıyor, yine vuruyor.
 Bir an korku boğazına çıkıyor. Nefesi hızlanıyor. Ya kimse gelmezse?
-Panik, enkaz altında ikinci düşmandır. Hızlı nefes, daha çok oksijen, daha çok toz, daha çok yorgunluk.
+Panik, enkaz altında ikinci düşmandır. Hızlı nefes daha çok oksijen harcar, daha çok toz çeker, seni daha çabuk yorar.
 Mert dörde kadar sayarak nefes alıyor, dörde kadar tutuyor, dörde kadar veriyor.
 Kafasında plan yapıyor: kurtulunca ilk ne yiyeceğim? Kime sarılacağım?
 Hayatta kalanların ortak noktası çoğu zaman güç değil, umut.

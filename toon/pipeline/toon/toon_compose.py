@@ -60,8 +60,11 @@ sample = next(FR.glob('s00_*.png'))
 W0, H0 = Image.open(sample).size
 W, H = W0 // 2 * 2, H0 // 2 * 2
 CAP_V2 = getattr(S, 'CAPTION', 'v2') != 'v1'
-font = ImageFont.truetype(CAP_FONT_V2 if CAP_V2 else CAP_FONT, int((CAP_SIZE_V2 if CAP_V2 else CAP_SIZE) * W / 1080))
-stroke = max(2, int((CAP_STROKE_V2 if CAP_V2 else 7) * W / 1080))
+UW = min(W, H)  # yatayda (uzun video) yazı boyu kısa kenara göre
+if W > H:
+    CAP_Y = .86
+font = ImageFont.truetype(CAP_FONT_V2 if CAP_V2 else CAP_FONT, int((CAP_SIZE_V2 if CAP_V2 else CAP_SIZE) * UW / 1080))
+stroke = max(2, int((CAP_STROKE_V2 if CAP_V2 else 7) * UW / 1080))
 # caption chunks: at most CAP_WORDS words, a new chunk at any pause or line change
 chunks, cur = [], []
 for w in words:
@@ -242,6 +245,12 @@ def with_fore(a, k, f):
 
 def rd(k, f):
     p = FR / f's{k:02d}_{f:04d}.png'
+    if not p.exists():  # TOON_STEP>1: kare 'ikişerli' render edildi, en yakın (önce geri) kareyi tut
+        for g in list(range(f - 1, f - 9, -1)) + list(range(f + 1, f + 9)):
+            q = FR / f's{k:02d}_{g:04d}.png'
+            if q.exists():
+                p = q
+                break
     if p not in cache:
         if len(cache) > 8:
             cache.clear()
@@ -266,6 +275,7 @@ enc = ['-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', f'{(S.LEN + STING) / 
 ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *src,
                        '-c:v', 'libx264', '-crf', str(CRF), '-preset', 'medium', '-pix_fmt', 'yuv420p', *enc, OUT], stdin=subprocess.PIPE)
 bad = 0
+LAST = None
 for f in range(F0, F1):
     k = next(i for i, (_, s0, b) in enumerate(S.SHOTS) if s0 <= f < b or i == len(S.SHOTS) - 1)
     s0, b = S.SHOTS[k][1:]
@@ -279,6 +289,9 @@ for f in range(F0, F1):
             img = blend(s0, rd(k - 1, f), img, f)
     except FileNotFoundError:
         bad += 1
+        if LAST is None:
+            continue
+        ff.stdin.write(LAST)  # kare asla atlanmaz: eksikse önceki kare tekrar yazılır (video kısalmaz, kararmaz)
         continue
     arr = graded(img, f)
     for l_ in getattr(S, 'LENSES', ()):
@@ -294,7 +307,8 @@ for f in range(F0, F1):
             if x <= f < y:
                 im.alpha_composite(caption(t))
                 break
-    ff.stdin.write(im.convert('RGB').tobytes())
+    LAST = im.convert('RGB').tobytes()
+    ff.stdin.write(LAST)
 if STING and F1 == S.LEN:  # end card (kapali)
     card = Image.new('RGB', (W, H), (8, 10, 16))
     lg = Image.open(BRAND).convert('RGBA')

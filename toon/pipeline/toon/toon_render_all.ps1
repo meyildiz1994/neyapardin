@@ -3,7 +3,7 @@
 # (delete a shot's frames to re-render it).
 # .\toon_render_all.ps1 -Reel <reel folder> -Name full_v1 [-Res 100] [-Samples 16] [-N 4] [-Audio voice.wav] [-World] [-NoCaptions]
 param([Parameter(Mandatory)][string]$Reel, [string]$Name = 'full_v1', [int]$Res = 100, [int]$Samples = 16, [int]$N = 4,
-      [string]$Audio = '', [switch]$World, [switch]$NoCaptions)
+      [string]$Audio = '', [switch]$World, [switch]$NoCaptions, [int]$Step = 1)
 $k = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Reel = (Resolve-Path $Reel).Path
 $Reels = (Resolve-Path "$k\..\..").Path   # <ROOT>\Reels
@@ -15,9 +15,11 @@ $t = "$Reel\toon"; $fr = "$t\_frames_$Name"; New-Item -ItemType Directory -Force
 if ($World -or -not (Test-Path "$t\world.blend")) { & $bl -b --factory-startup -P "$k\toon_world.py" -- $Reel "$t\world.blend" 2>$null | Select-String -Pattern 'WORLD_OK|Error|Traceback|File "' | Select-Object -First 8 }
 & $py "$k\toon_story.py" $Reel | Select-Object -Last 3
 $Len = [int](& $py -c "import sys; sys.path.insert(0, sys.argv[1]); from toon_story import load_story; print(load_story(sys.argv[2]).LEN)" $k $Reel)
+# -Step 2: kareler ikişerli render edilir (her çekimin ilk karesi dahil), compose aradaki kareyi tutar. Uzun videoda render süresini yarıya indirir.
+$Frames = @((& $py -c "import sys; sys.path.insert(0, sys.argv[1]); from toon_story import load_story; S = load_story(sys.argv[2]); st = {s for _, s, _ in S.SHOTS}; n = int(sys.argv[3]); print(','.join(str(f) for f in range(S.LEN) if f % n == 0 or f in st))" $k $Reel $Step) -split ',' | ForEach-Object { [int]$_ })
 Set-Content "$Reel\STATUS.txt" "toon: step=cards pass=$Name" -Encoding utf8
 $cs = 0..3 | ForEach-Object {
-    $i = $_; $list = (0..($Len - 1) | Where-Object { $_ % 4 -eq $i }) -join ','
+    $i = $_; $list = ($Frames | Where-Object { $_ % 4 -eq $i }) -join ','
     Start-Process -FilePath $py -ArgumentList @("`"$k\toon_cards.py`"", "`"$Reel`"", "`"$t\_cards`"", $list) -NoNewWindow -PassThru -RedirectStandardOutput "$t\_cards_$i.log" -RedirectStandardError "$t\_cards_$i.err"
 }
 $cs | Wait-Process
@@ -26,7 +28,7 @@ Add-Content "$Reel\render_log.txt" "$(Get-Date -Format s) toon $Name res=$Res sa
 $have = @{}; Get-ChildItem $fr -Filter *.png | ForEach-Object { $have[[int]($_.BaseName -split '_')[-1]] = 1 }
 $ps = @()
 for ($i = 0; $i -lt $N; $i++) {
-    $list = (0..($Len - 1) | Where-Object { $_ % $N -eq $i -and -not $have[$_] }) -join ','
+    $list = ($Frames | Where-Object { $_ % $N -eq $i -and -not $have[$_] }) -join ','
     if (-not $list) { continue }
     if ($list -notmatch ',') { $list = "$list,$list" }
     $ps += Start-Process -FilePath $bl -ArgumentList @('-b', "`"$t\world.blend`"", '-P', "`"$k\toon_render.py`"", '--', "`"$Reel`"", "`"$t\_cards`"", "`"$fr`"", $Res, $Samples, $list) -NoNewWindow -PassThru -RedirectStandardOutput "$t\_render_$i.log" -RedirectStandardError "$t\_render_$i.err"

@@ -8,7 +8,7 @@ PY = sys.executable
 p = argparse.ArgumentParser()
 p.add_argument('reel'); p.add_argument('--name', default='full_v1'); p.add_argument('--res', type=int, default=100)
 p.add_argument('--samples', type=int, default=16); p.add_argument('--n', type=int, default=4); p.add_argument('--audio', default='')
-p.add_argument('--world', action='store_true'); p.add_argument('--no-captions', action='store_true')
+p.add_argument('--world', action='store_true'); p.add_argument('--step', type=int, default=1); p.add_argument('--no-captions', action='store_true')
 a = p.parse_args()
 R = Path(a.reel).resolve(); T = R / 'toon'; FR = T / f'_frames_{a.name}'
 FR.mkdir(parents=True, exist_ok=True)
@@ -21,14 +21,16 @@ if a.world or not (T / 'world.blend').exists():
     print(''.join(l for l in open(T / '_world.log') if 'WORLD_OK' in l or 'Error' in l or 'Traceback' in l)[:2000])
 subprocess.run([PY, str(K / 'toon_story.py'), str(R)], check=False)
 sys.path.insert(0, str(K)); from toon_story import load_story
-L = load_story(str(R)).LEN
-cs = [subprocess.Popen([PY, str(K / 'toon_cards.py'), str(R), str(T / '_cards'), ','.join(str(f) for f in range(L) if f % 4 == i)],
+S_ = load_story(str(R)); L = S_.LEN
+ST = {s for _, s, _ in S_.SHOTS}
+FRAMES = [f for f in range(L) if f % a.step == 0 or f in ST]
+cs = [subprocess.Popen([PY, str(K / 'toon_cards.py'), str(R), str(T / '_cards'), ','.join(str(f) for f in FRAMES if f % 4 == i)],
                        stdout=open(T / f'_cards_{i}.log', 'w'), stderr=subprocess.STDOUT) for i in range(4)]
 [c.wait() for c in cs]
 have = {int(Path(x).stem.split('_')[-1]) for x in glob.glob(str(FR / '*.png'))}
 ps = []
 for i in range(a.n):
-    lst = [str(f) for f in range(L) if f % a.n == i and f not in have]
+    lst = [str(f) for f in FRAMES if f % a.n == i and f not in have]
     if not lst: continue
     if len(lst) == 1: lst *= 2
     ps.append(bl(str(T / 'world.blend'), 'toon_render.py', R, T / '_cards', FR, a.res, a.samples, ','.join(lst), log=T / f'_render_{i}.log'))

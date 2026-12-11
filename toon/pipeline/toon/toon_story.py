@@ -410,7 +410,7 @@ def tickets_at(streams, f, cap):
     return out[-cap:]
 
 
-TAN_W, TAN_H = 18 * 1080 / 1920, 18
+TAN_W, TAN_H = (18, 18 * 1080 / 1920) if __import__('os').environ.get('TOON_ASPECT') == 'h' else (18 * 1080 / 1920, 18)
 CAM_GAIN = .35  # Studio edition: every camera move runs at about a third of its size
 LITE_LIGHT = dict(sun='#fff1d8', sun_energy=1.9, world='#dfe6f0', world_strength=.45, sun_rot=(55, 0, -30))
 

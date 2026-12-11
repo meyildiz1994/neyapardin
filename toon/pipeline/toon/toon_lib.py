@@ -33,7 +33,8 @@ def init_scene():
     sc.render.engine = 'BLENDER_EEVEE'
     sc.view_settings.view_transform = 'Standard'
     sc.view_settings.look = 'None'
-    sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
+    # TOON_ASPECT=h -> yatay 1920x1080 (uzun video), varsayılan dikey Short
+    sc.render.resolution_x, sc.render.resolution_y = (1920, 1080) if os.environ.get('TOON_ASPECT') == 'h' else (1080, 1920)
     sc.render.fps = 30
     sc.render.film_transparent = False
     try:

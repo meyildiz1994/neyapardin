@@ -5,6 +5,9 @@ Türkçe, Shorts odaklı ikinci kanal (Final Inventory'den ayrı). Format: bir h
 ## Yeni üretim yolu: Toon Studio (Emre, 7 Ara 2026)
 Emre 7 Ara'da videoların Beta Version Toon Studio ile (Claude Code + Blender, çizgi karakterler 3D sette) yapılmasını istedi. Kit `toon/` klasöründe, talimatlar `toon/skill/SKILL.md`. Kısa film gibi kurgu ve sürekli kanca (11 Ara: sakin/uzun sahne şartı kalktı), kararma yok, kare taraması ve "ElevenLabs yalnız ses" kuralları orada da geçerli.
 
+**Takvim (Emre, 11 Ara gece):** ana iş haftada 1 uzun tam animasyon video (Cumartesi 13:00), @halahayattasin tarzı: 2. tekil şahıs, saat saat ilerleyen hayatta kalma hikâyesi, araya "Sen ne yapardın?" durakları. Short'lar haftada 2 (Salı + Perşembe 18:00).
+**Uzun video (toon, yatay):** örnek `toon/uzun/2026-12-19-deprem/`. Senaryo bölümlere ayrılır (b00..), her bölüm ayrı ElevenLabs sesi; `satirlar.txt` satır başlangıçları, `story.py` her satıra bir çekim kurar. Render `TOON_ASPECT=h` (1920x1080) ve `-Step 2` (kareler ikişerli, süre yarıya; compose aradaki kareyi tutar, kare asla atlanmaz). PC'de `YAP.ps1` (urls.txt'deki sesleri indirir, birleştirir, render, miks, tarama). ~7 dk video ≈ 7-8 saat render.
+
 ## Kararlar (Emre, 4 Ara 2026)
 - Konu yönü: "Ne yapardın / hayatta kalma" Shorts (vidIQ araştırması: "Meğer Böyleymiş Kanka" 12 Kas'ta açıldı, 22 Short'ta 2,38M izlenme, 1.160 abone; çoğu tek bir 990B'lik Short'tan).
 - **Ekranda geri sayım sayacı YOK** ("cevaba diye saniye saymak mantıksız"). `ny_short.py` varsayılanı sayaçsız; tik sesleri de kapalı.
