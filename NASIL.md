@@ -3,7 +3,7 @@
 Türkçe, Shorts odaklı ikinci kanal (Final Inventory'den ayrı). Format: bir hayatta kalma / "sen olsan ne yapardın?" sorusu, kısa bir bekletme, büyük kırmızı **CEVAP** damgası, açıklama, sonda yorum çağrısı. 35-45 sn, 1080x1920.
 
 ## Yeni üretim yolu: Toon Studio (Emre, 7 Ara 2026)
-Emre 7 Ara'da videoların Beta Version Toon Studio ile (Claude Code + Blender, çizgi karakterler 3D sette) yapılmasını istedi. Kit `toon/` klasöründe, talimatlar `toon/skill/SKILL.md`. Sakin kurgu, kararma yok, kare taraması ve "ElevenLabs yalnız ses" kuralları orada da geçerli.
+Emre 7 Ara'da videoların Beta Version Toon Studio ile (Claude Code + Blender, çizgi karakterler 3D sette) yapılmasını istedi. Kit `toon/` klasöründe, talimatlar `toon/skill/SKILL.md`. Kısa film gibi kurgu ve sürekli kanca (11 Ara: sakin/uzun sahne şartı kalktı), kararma yok, kare taraması ve "ElevenLabs yalnız ses" kuralları orada da geçerli.
 
 ## Kararlar (Emre, 4 Ara 2026)
 - Konu yönü: "Ne yapardın / hayatta kalma" Shorts (vidIQ araştırması: "Meğer Böyleymiş Kanka" 12 Kas'ta açıldı, 22 Short'ta 2,38M izlenme, 1.160 abone; çoğu tek bir 990B'lik Short'tan).

@@ -11,16 +11,22 @@ Kit `meyildiz1994/neyapardin` reposunda `toon/` klasöründe. Her video için ik
 
 ## Değişmez kanal kuralları (Emre)
 - ElevenLabs YALNIZCA ses içindir. ElevenLabs'ten asla video veya görsel üretme.
-- Sakin kurgu: çekim başına en az 4 sn, geçişler yalnız `cut` veya `dissolve`. `whip`, `flash`, `iris`, `blast`, `puff`, `through`, `passby` geçişleri, ekranı dolduran patlama/flaş efektleri, kamera sarsıntısı, gren ve zıplayan yazı YOK.
-- Kararma yok: siyaha/siyahtan geçiş, bitiş kartı yok (kitte kapatıldı, geri açma).
+- İzlenme süresi önce gelir (Emre, 11 Ara): sahnelerin sakin ve uzun olması gerekmez; seyirciyi tutan, sürekli kanca taşıyan hızlı kurgu serbest (sık kesme, 2-4 sn'lik çekimler, güçlü kamera hareketleri). Geçişler `cut` veya `dissolve`; `flash`, `blast`, `iris` gibi parlama/kararma yapan geçişler YOK.
+- Teknik bozukluk yasak: siyaha/siyahtan geçiş, kararma, kare atlaması, tek karelik araya giren görüntü, gren YOK (bitiş kartı kitte kapatıldı, geri açma).
 - Gürültü = gren: final render en az `-Samples 16` (tercihen 32). `-Samples 4` yalnız önizleme içindir, asla yayına gitmez.
 - Her final videoyu zamanlamadan önce `kare_tarama.py` ile tara (`toon_run.py` / `toon_render_all.ps1` bunu kendisi yapar; şüpheli kare varsa çıktı `.BOZUK.mp4` olur ve o video yüklenmez, sorun kaynağında düzeltilir).
 - Yayındaki videolara Emre sormadan dokunma. Yeni videolar onay sormadan hazırlanıp zamanlanır.
 - Emre dosya indirip yüklemez: ses ve diğer dosyaları Claude kendisi alır (Emre'nin tarayıcısında indir, `C:\Users\Emre Yıldız\Downloads` klasöründen al).
 - Kanal: Ne Yapardın? @neyapardin.official (UCg1HIjOllVWq3YmLszRUXtA). Emre'nin kişisel kanalına asla dokunma.
 
-## Format
-35-45 sn, 1080x1920, 30 fps. Akış: ilk cümle rakam/şok ve soru (ilk 3 sn hareketli) → durum → "Sen olsan ne yapardın?" → kısa bekleme (sayaç yok) → büyük kırmızı **CEVAP** levhası → doğru cevap ve açıklama (resmi kaynaklara uygun, kanca dürüst, cevap mutlaka verilir) → sonda tek çağrı "Sen ne yapardın? Yorumlara yaz".
+## Format: kısa film (Emre, 11 Ara)
+35-45 sn, 1080x1920, 30 fps. Her video karakterli küçük bir film: adı olan bir kahraman, belli bir mekân, giderek artan tehlike.
+1. **Soğuk açılış (0-2 sn):** olayın ortasından gir (kaynar su dökülüyor, araba suya gömülüyor). İlk cümle şok ya da rakam; ekranda büyük soru.
+2. **Gerilim (2-12 sn):** kahraman yanlış şeyi yapmak üzere; yan karakterler yaygın yanlışı bağırır. Her 2-4 sn'de yeni çekim ya da yeni bilgi.
+3. **Durdur ve sor:** "Sen olsan ne yapardın?" kısa sessizlik (sayaç yok).
+4. **Açık döngüler:** cevaba giderken merak tut ("ama asıl hata ikinci adımda", "çoğu kişi üçüncüyü bilmiyor").
+5. **Cevap ve sonuç:** kırmızı CEVAP levhası; doğru adımlar kahramana uygulatılarak gösterilir, kahraman kurtulur (cevap mutlaka verilir, bilgi resmi kaynaklara uygun, kanca dürüst).
+6. **Kapanış:** "Sen ne yapardın? Yorumlara yaz" (tek çağrı).
 
 ## İş akışı
 1. **Senaryo.** Emre senaryo verdiyse kelimesi kelimesine kullan; fikir verdiyse yukarıdaki formatta yaz: saniyede ~2,5 kelime, her satıra bir cümle, sade konuşma Türkçesi. Sayıları ve kısaltmaları okunduğu gibi yaz ("bin dokuz yüz doksan dokuz", "Afad"). `toon/reels/<tarih>-<slug>/script.txt` olarak kaydet.
