@@ -1,0 +1,4664 @@
+[
+{
+"word": "Saat",
+"start": 0.4,
+"end": 0.794,
+"line": 1
+},
+{
+"word": "dört",
+"start": 0.829,
+"end": 1.223,
+"line": 1
+},
+{
+"word": "on",
+"start": 1.258,
+"end": 1.494,
+"line": 1
+},
+{
+"word": "yedi.",
+"start": 1.515,
+"end": 1.988,
+"line": 1
+},
+{
+"word": "İstanbul",
+"start": 2.029,
+"end": 2.74,
+"line": 1
+},
+{
+"word": "uyuyor.",
+"start": 2.801,
+"end": 3.432,
+"line": 1
+},
+{
+"word": "Sen",
+"start": 3.487,
+"end": 3.803,
+"line": 1
+},
+{
+"word": "de",
+"start": 3.83,
+"end": 4.067,
+"line": 1
+},
+{
+"word": "uyuyorsun.",
+"start": 4.088,
+"end": 4.956,
+"line": 1
+},
+{
+"word": "Sonra",
+"start": 5.381,
+"end": 5.691,
+"line": 2
+},
+{
+"word": "yatağın",
+"start": 5.718,
+"end": 6.132,
+"line": 2
+},
+{
+"word": "kendi",
+"start": 6.168,
+"end": 6.479,
+"line": 2
+},
+{
+"word": "kendine",
+"start": 6.506,
+"end": 6.92,
+"line": 2
+},
+{
+"word": "kaymaya",
+"start": 6.956,
+"end": 7.37,
+"line": 2
+},
+{
+"word": "başlıyor.",
+"start": 7.406,
+"end": 7.923,
+"line": 2
+},
+{
+"word": "Bu",
+"start": 8.318,
+"end": 8.517,
+"line": 3
+},
+{
+"word": "videoda",
+"start": 8.535,
+"end": 9.066,
+"line": 3
+},
+{
+"word": "bir",
+"start": 9.112,
+"end": 9.378,
+"line": 3
+},
+{
+"word": "deprem",
+"start": 9.401,
+"end": 9.865,
+"line": 3
+},
+{
+"word": "gecesini,",
+"start": 9.906,
+"end": 10.57,
+"line": 3
+},
+{
+"word": "saat",
+"start": 10.628,
+"end": 10.96,
+"line": 3
+},
+{
+"word": "saat,",
+"start": 10.989,
+"end": 11.387,
+"line": 3
+},
+{
+"word": "enkazın",
+"start": 11.422,
+"end": 11.953,
+"line": 3
+},
+{
+"word": "altında",
+"start": 11.999,
+"end": 12.53,
+"line": 3
+},
+{
+"word": "yaşayacaksın.",
+"start": 12.577,
+"end": 13.506,
+"line": 3
+},
+{
+"word": "Her",
+"start": 13.937,
+"end": 14.23,
+"line": 4
+},
+{
+"word": "durakta",
+"start": 14.256,
+"end": 14.842,
+"line": 4
+},
+{
+"word": "sana",
+"start": 14.893,
+"end": 15.26,
+"line": 4
+},
+{
+"word": "soracağım:",
+"start": 15.292,
+"end": 16.098,
+"line": 4
+},
+{
+"word": "sen",
+"start": 16.168,
+"end": 16.462,
+"line": 4
+},
+{
+"word": "ne",
+"start": 16.487,
+"end": 16.707,
+"line": 4
+},
+{
+"word": "yapardın?",
+"start": 16.726,
+"end": 17.459,
+"line": 4
+},
+{
+"word": "Yanlış",
+"start": 17.873,
+"end": 18.31,
+"line": 5
+},
+{
+"word": "cevap,",
+"start": 18.349,
+"end": 18.786,
+"line": 5
+},
+{
+"word": "bu",
+"start": 18.824,
+"end": 19.012,
+"line": 5
+},
+{
+"word": "gecede",
+"start": 19.028,
+"end": 19.465,
+"line": 5
+},
+{
+"word": "hayatına",
+"start": 19.503,
+"end": 20.066,
+"line": 5
+},
+{
+"word": "mal",
+"start": 20.115,
+"end": 20.365,
+"line": 5
+},
+{
+"word": "olabilir.",
+"start": 20.386,
+"end": 21.011,
+"line": 5
+},
+{
+"word": "Bakalım",
+"start": 21.066,
+"end": 21.566,
+"line": 5
+},
+{
+"word": "kaçını",
+"start": 21.609,
+"end": 22.047,
+"line": 5
+},
+{
+"word": "bileceksin.",
+"start": 22.085,
+"end": 22.835,
+"line": 5
+},
+{
+"word": "Önce",
+"start": 25.05,
+"end": 25.33,
+"line": 6
+},
+{
+"word": "bir",
+"start": 25.355,
+"end": 25.579,
+"line": 6
+},
+{
+"word": "uğultu.",
+"start": 25.598,
+"end": 26.047,
+"line": 6
+},
+{
+"word": "Sonra",
+"start": 26.086,
+"end": 26.422,
+"line": 6
+},
+{
+"word": "cam",
+"start": 26.451,
+"end": 26.675,
+"line": 6
+},
+{
+"word": "bardaklar",
+"start": 26.695,
+"end": 27.255,
+"line": 6
+},
+{
+"word": "şıngırdıyor.",
+"start": 27.304,
+"end": 28.033,
+"line": 6
+},
+{
+"word": "Duvardaki",
+"start": 28.096,
+"end": 28.657,
+"line": 6
+},
+{
+"word": "tablo",
+"start": 28.706,
+"end": 29.042,
+"line": 6
+},
+{
+"word": "yere",
+"start": 29.071,
+"end": 29.351,
+"line": 6
+},
+{
+"word": "düşüyor.",
+"start": 29.376,
+"end": 29.88,
+"line": 6
+},
+{
+"word": "Bina",
+"start": 30.274,
+"end": 30.61,
+"line": 7
+},
+{
+"word": "sağa",
+"start": 30.64,
+"end": 30.976,
+"line": 7
+},
+{
+"word": "sola",
+"start": 31.005,
+"end": 31.342,
+"line": 7
+},
+{
+"word": "sallanıyor,",
+"start": 31.371,
+"end": 32.179,
+"line": 7
+},
+{
+"word": "sen",
+"start": 32.249,
+"end": 32.518,
+"line": 7
+},
+{
+"word": "yataktasın.",
+"start": 32.541,
+"end": 33.349,
+"line": 7
+},
+{
+"word": "Aklından",
+"start": 33.769,
+"end": 34.38,
+"line": 8
+},
+{
+"word": "tek",
+"start": 34.433,
+"end": 34.705,
+"line": 8
+},
+{
+"word": "bir",
+"start": 34.729,
+"end": 35.0,
+"line": 8
+},
+{
+"word": "şey",
+"start": 35.024,
+"end": 35.296,
+"line": 8
+},
+{
+"word": "geçiyor:",
+"start": 35.319,
+"end": 35.931,
+"line": 8
+},
+{
+"word": "koş,",
+"start": 35.984,
+"end": 36.324,
+"line": 8
+},
+{
+"word": "dışarı",
+"start": 36.353,
+"end": 36.829,
+"line": 8
+},
+{
+"word": "çık!",
+"start": 36.87,
+"end": 37.209,
+"line": 8
+},
+{
+"word": "Kapı",
+"start": 37.589,
+"end": 37.915,
+"line": 9
+},
+{
+"word": "üç",
+"start": 37.943,
+"end": 38.138,
+"line": 9
+},
+{
+"word": "metre",
+"start": 38.155,
+"end": 38.546,
+"line": 9
+},
+{
+"word": "ötede.",
+"start": 38.58,
+"end": 39.035,
+"line": 9
+},
+{
+"word": "Merdivenler",
+"start": 39.075,
+"end": 39.856,
+"line": 9
+},
+{
+"word": "dört",
+"start": 39.924,
+"end": 40.25,
+"line": 9
+},
+{
+"word": "kat",
+"start": 40.278,
+"end": 40.538,
+"line": 9
+},
+{
+"word": "aşağıda.",
+"start": 40.561,
+"end": 41.147,
+"line": 9
+},
+{
+"word": "Sen",
+"start": 41.548,
+"end": 41.711,
+"line": 10
+},
+{
+"word": "ne",
+"start": 41.725,
+"end": 41.847,
+"line": 10
+},
+{
+"word": "yapardın?",
+"start": 41.858,
+"end": 42.265,
+"line": 10
+},
+{
+"word": "Koşma.",
+"start": 44.3,
+"end": 44.686,
+"line": 11
+},
+{
+"word": "Sarsıntı",
+"start": 44.72,
+"end": 45.217,
+"line": 11
+},
+{
+"word": "sırasında",
+"start": 45.26,
+"end": 45.812,
+"line": 11
+},
+{
+"word": "koşanlar,",
+"start": 45.86,
+"end": 46.412,
+"line": 11
+},
+{
+"word": "düşen",
+"start": 46.46,
+"end": 46.791,
+"line": 11
+},
+{
+"word": "eşyalar",
+"start": 46.82,
+"end": 47.262,
+"line": 11
+},
+{
+"word": "ve",
+"start": 47.3,
+"end": 47.466,
+"line": 11
+},
+{
+"word": "kırılan",
+"start": 47.48,
+"end": 47.922,
+"line": 11
+},
+{
+"word": "camlar",
+"start": 47.96,
+"end": 48.347,
+"line": 11
+},
+{
+"word": "yüzünden",
+"start": 48.38,
+"end": 48.877,
+"line": 11
+},
+{
+"word": "yaralanıyor.",
+"start": 48.921,
+"end": 49.638,
+"line": 11
+},
+{
+"word": "Sarsıntı",
+"start": 49.701,
+"end": 50.197,
+"line": 11
+},
+{
+"word": "sırasında",
+"start": 50.241,
+"end": 50.793,
+"line": 11
+},
+{
+"word": "merdiven",
+"start": 50.841,
+"end": 51.338,
+"line": 11
+},
+{
+"word": "ve",
+"start": 51.381,
+"end": 51.546,
+"line": 11
+},
+{
+"word": "asansör",
+"start": 51.561,
+"end": 52.002,
+"line": 11
+},
+{
+"word": "en",
+"start": 52.041,
+"end": 52.206,
+"line": 11
+},
+{
+"word": "tehlikeli",
+"start": 52.221,
+"end": 52.773,
+"line": 11
+},
+{
+"word": "yerlerdir.",
+"start": 52.821,
+"end": 53.428,
+"line": 11
+},
+{
+"word": "Doğrusu:",
+"start": 53.831,
+"end": 54.414,
+"line": 12
+},
+{
+"word": "çök,",
+"start": 54.464,
+"end": 54.788,
+"line": 12
+},
+{
+"word": "kapan,",
+"start": 54.816,
+"end": 55.269,
+"line": 12
+},
+{
+"word": "tutun.",
+"start": 55.308,
+"end": 55.762,
+"line": 12
+},
+{
+"word": "Yere",
+"start": 55.801,
+"end": 56.125,
+"line": 12
+},
+{
+"word": "çök,",
+"start": 56.153,
+"end": 56.476,
+"line": 12
+},
+{
+"word": "başını",
+"start": 56.505,
+"end": 56.958,
+"line": 12
+},
+{
+"word": "ve",
+"start": 56.997,
+"end": 57.191,
+"line": 12
+},
+{
+"word": "enseni",
+"start": 57.208,
+"end": 57.661,
+"line": 12
+},
+{
+"word": "kollarınla",
+"start": 57.701,
+"end": 58.413,
+"line": 12
+},
+{
+"word": "kapat,",
+"start": 58.475,
+"end": 58.928,
+"line": 12
+},
+{
+"word": "sağlam",
+"start": 58.967,
+"end": 59.42,
+"line": 12
+},
+{
+"word": "bir",
+"start": 59.46,
+"end": 59.718,
+"line": 12
+},
+{
+"word": "eşyaya",
+"start": 59.741,
+"end": 60.194,
+"line": 12
+},
+{
+"word": "tutun.",
+"start": 60.233,
+"end": 60.687,
+"line": 12
+},
+{
+"word": "Yataktaysan,",
+"start": 61.076,
+"end": 61.824,
+"line": 13
+},
+{
+"word": "yastığı",
+"start": 61.889,
+"end": 62.35,
+"line": 13
+},
+{
+"word": "başına",
+"start": 62.39,
+"end": 62.793,
+"line": 13
+},
+{
+"word": "bastır",
+"start": 62.828,
+"end": 63.231,
+"line": 13
+},
+{
+"word": "ve",
+"start": 63.266,
+"end": 63.438,
+"line": 13
+},
+{
+"word": "yatağın",
+"start": 63.453,
+"end": 63.914,
+"line": 13
+},
+{
+"word": "yanına,",
+"start": 63.954,
+"end": 64.414,
+"line": 13
+},
+{
+"word": "yere",
+"start": 64.454,
+"end": 64.742,
+"line": 13
+},
+{
+"word": "geç.",
+"start": 64.767,
+"end": 65.055,
+"line": 13
+},
+{
+"word": "Mert",
+"start": 65.43,
+"end": 65.685,
+"line": 14
+},
+{
+"word": "de",
+"start": 65.707,
+"end": 65.861,
+"line": 14
+},
+{
+"word": "öyle",
+"start": 65.874,
+"end": 66.129,
+"line": 14
+},
+{
+"word": "yapıyor.",
+"start": 66.151,
+"end": 66.611,
+"line": 14
+},
+{
+"word": "Yatağın",
+"start": 66.651,
+"end": 67.059,
+"line": 14
+},
+{
+"word": "dibine",
+"start": 67.094,
+"end": 67.452,
+"line": 14
+},
+{
+"word": "çöküyor,",
+"start": 67.483,
+"end": 67.942,
+"line": 14
+},
+{
+"word": "yastığı",
+"start": 67.982,
+"end": 68.39,
+"line": 14
+},
+{
+"word": "başına",
+"start": 68.426,
+"end": 68.783,
+"line": 14
+},
+{
+"word": "bastırıyor.",
+"start": 68.814,
+"end": 69.427,
+"line": 14
+},
+{
+"word": "Kırk",
+"start": 69.83,
+"end": 70.114,
+"line": 15
+},
+{
+"word": "saniye.",
+"start": 70.139,
+"end": 70.593,
+"line": 15
+},
+{
+"word": "Hayatının",
+"start": 70.633,
+"end": 71.201,
+"line": 15
+},
+{
+"word": "en",
+"start": 71.25,
+"end": 71.42,
+"line": 15
+},
+{
+"word": "uzun",
+"start": 71.435,
+"end": 71.719,
+"line": 15
+},
+{
+"word": "kırk",
+"start": 71.744,
+"end": 72.028,
+"line": 15
+},
+{
+"word": "saniyesi.",
+"start": 72.053,
+"end": 72.621,
+"line": 15
+},
+{
+"word": "Sonra",
+"start": 74.82,
+"end": 75.162,
+"line": 16
+},
+{
+"word": "bir",
+"start": 75.191,
+"end": 75.419,
+"line": 16
+},
+{
+"word": "an",
+"start": 75.439,
+"end": 75.61,
+"line": 16
+},
+{
+"word": "sessizlik.",
+"start": 75.625,
+"end": 76.251,
+"line": 16
+},
+{
+"word": "Ve",
+"start": 76.305,
+"end": 76.476,
+"line": 16
+},
+{
+"word": "arkasından",
+"start": 76.491,
+"end": 77.118,
+"line": 16
+},
+{
+"word": "büyük",
+"start": 77.172,
+"end": 77.514,
+"line": 16
+},
+{
+"word": "bir",
+"start": 77.543,
+"end": 77.771,
+"line": 16
+},
+{
+"word": "gürültü.",
+"start": 77.791,
+"end": 78.303,
+"line": 16
+},
+{
+"word": "Toz.",
+"start": 78.698,
+"end": 79.089,
+"line": 17
+},
+{
+"word": "Karanlık.",
+"start": 79.123,
+"end": 79.905,
+"line": 17
+},
+{
+"word": "Kulaklarında",
+"start": 79.973,
+"end": 80.989,
+"line": 17
+},
+{
+"word": "çınlama.",
+"start": 81.077,
+"end": 81.781,
+"line": 17
+},
+{
+"word": "Gözlerini",
+"start": 82.192,
+"end": 82.672,
+"line": 18
+},
+{
+"word": "açıyorsun",
+"start": 82.714,
+"end": 83.194,
+"line": 18
+},
+{
+"word": "ama",
+"start": 83.236,
+"end": 83.428,
+"line": 18
+},
+{
+"word": "hiçbir",
+"start": 83.445,
+"end": 83.781,
+"line": 18
+},
+{
+"word": "şey",
+"start": 83.81,
+"end": 84.003,
+"line": 18
+},
+{
+"word": "görmüyorsun.",
+"start": 84.019,
+"end": 84.644,
+"line": 18
+},
+{
+"word": "Göğsünün",
+"start": 85.048,
+"end": 85.569,
+"line": 19
+},
+{
+"word": "üstünde",
+"start": 85.614,
+"end": 86.077,
+"line": 19
+},
+{
+"word": "bir",
+"start": 86.117,
+"end": 86.348,
+"line": 19
+},
+{
+"word": "ağırlık",
+"start": 86.369,
+"end": 86.831,
+"line": 19
+},
+{
+"word": "var.",
+"start": 86.872,
+"end": 87.161,
+"line": 19
+},
+{
+"word": "Bacağını",
+"start": 87.186,
+"end": 87.707,
+"line": 19
+},
+{
+"word": "oynatabiliyorsun",
+"start": 87.752,
+"end": 88.736,
+"line": 19
+},
+{
+"word": "ama",
+"start": 88.821,
+"end": 89.053,
+"line": 19
+},
+{
+"word": "kalkamıyorsun.",
+"start": 89.073,
+"end": 89.941,
+"line": 19
+},
+{
+"word": "Bina",
+"start": 90.366,
+"end": 90.71,
+"line": 20
+},
+{
+"word": "yıkıldı.",
+"start": 90.74,
+"end": 91.36,
+"line": 20
+},
+{
+"word": "Ve",
+"start": 91.414,
+"end": 91.621,
+"line": 20
+},
+{
+"word": "sen",
+"start": 91.639,
+"end": 91.914,
+"line": 20
+},
+{
+"word": "altındasın.",
+"start": 91.938,
+"end": 92.765,
+"line": 20
+},
+{
+"word": "Burnuna",
+"start": 93.187,
+"end": 93.641,
+"line": 21
+},
+{
+"word": "kesif",
+"start": 93.681,
+"end": 94.021,
+"line": 21
+},
+{
+"word": "bir",
+"start": 94.051,
+"end": 94.278,
+"line": 21
+},
+{
+"word": "koku",
+"start": 94.298,
+"end": 94.582,
+"line": 21
+},
+{
+"word": "geliyor.",
+"start": 94.606,
+"end": 95.117,
+"line": 21
+},
+{
+"word": "Gaz",
+"start": 95.162,
+"end": 95.389,
+"line": 21
+},
+{
+"word": "kokusu.",
+"start": 95.408,
+"end": 95.863,
+"line": 21
+},
+{
+"word": "Cebinde",
+"start": 96.252,
+"end": 96.728,
+"line": 22
+},
+{
+"word": "çakmak",
+"start": 96.769,
+"end": 97.185,
+"line": 22
+},
+{
+"word": "var.",
+"start": 97.221,
+"end": 97.519,
+"line": 22
+},
+{
+"word": "Etrafı",
+"start": 97.544,
+"end": 97.961,
+"line": 22
+},
+{
+"word": "görmek",
+"start": 97.997,
+"end": 98.413,
+"line": 22
+},
+{
+"word": "için",
+"start": 98.449,
+"end": 98.746,
+"line": 22
+},
+{
+"word": "yakmak",
+"start": 98.772,
+"end": 99.188,
+"line": 22
+},
+{
+"word": "istiyorsun.",
+"start": 99.225,
+"end": 99.938,
+"line": 22
+},
+{
+"word": "Sen",
+"start": 100.35,
+"end": 100.553,
+"line": 23
+},
+{
+"word": "ne",
+"start": 100.571,
+"end": 100.723,
+"line": 23
+},
+{
+"word": "yapardın?",
+"start": 100.736,
+"end": 101.244,
+"line": 23
+},
+{
+"word": "Asla",
+"start": 103.288,
+"end": 103.609,
+"line": 24
+},
+{
+"word": "yakma.",
+"start": 103.637,
+"end": 104.086,
+"line": 24
+},
+{
+"word": "Kırılan",
+"start": 104.125,
+"end": 104.639,
+"line": 24
+},
+{
+"word": "doğalgaz",
+"start": 104.683,
+"end": 105.261,
+"line": 24
+},
+{
+"word": "borusundan",
+"start": 105.311,
+"end": 106.018,
+"line": 24
+},
+{
+"word": "sızan",
+"start": 106.079,
+"end": 106.464,
+"line": 24
+},
+{
+"word": "gaz,",
+"start": 106.498,
+"end": 106.819,
+"line": 24
+},
+{
+"word": "tek",
+"start": 106.846,
+"end": 107.103,
+"line": 24
+},
+{
+"word": "bir",
+"start": 107.126,
+"end": 107.382,
+"line": 24
+},
+{
+"word": "kıvılcımla",
+"start": 107.405,
+"end": 108.111,
+"line": 24
+},
+{
+"word": "patlayabilir.",
+"start": 108.172,
+"end": 109.071,
+"line": 24
+},
+{
+"word": "Çakmak",
+"start": 109.499,
+"end": 109.96,
+"line": 25
+},
+{
+"word": "yok,",
+"start": 110.0,
+"end": 110.33,
+"line": 25
+},
+{
+"word": "kibrit",
+"start": 110.359,
+"end": 110.82,
+"line": 25
+},
+{
+"word": "yok,",
+"start": 110.86,
+"end": 111.189,
+"line": 25
+},
+{
+"word": "elektrik",
+"start": 111.218,
+"end": 111.811,
+"line": 25
+},
+{
+"word": "düğmesi",
+"start": 111.863,
+"end": 112.39,
+"line": 25
+},
+{
+"word": "yok.",
+"start": 112.436,
+"end": 112.765,
+"line": 25
+},
+{
+"word": "Telefonun",
+"start": 113.144,
+"end": 113.574,
+"line": 26
+},
+{
+"word": "feneri",
+"start": 113.611,
+"end": 113.912,
+"line": 26
+},
+{
+"word": "çok",
+"start": 113.939,
+"end": 114.111,
+"line": 26
+},
+{
+"word": "daha",
+"start": 114.126,
+"end": 114.341,
+"line": 26
+},
+{
+"word": "güvenli.",
+"start": 114.359,
+"end": 114.746,
+"line": 26
+},
+{
+"word": "Mert",
+"start": 116.93,
+"end": 117.229,
+"line": 27
+},
+{
+"word": "elini",
+"start": 117.255,
+"end": 117.615,
+"line": 27
+},
+{
+"word": "yavaşça",
+"start": 117.646,
+"end": 118.125,
+"line": 27
+},
+{
+"word": "kımıldatıyor.",
+"start": 118.167,
+"end": 119.005,
+"line": 27
+},
+{
+"word": "Telefon",
+"start": 119.078,
+"end": 119.557,
+"line": 27
+},
+{
+"word": "yanında,",
+"start": 119.599,
+"end": 120.138,
+"line": 27
+},
+{
+"word": "ekranı",
+"start": 120.184,
+"end": 120.604,
+"line": 27
+},
+{
+"word": "çatlak",
+"start": 120.64,
+"end": 121.059,
+"line": 27
+},
+{
+"word": "ama",
+"start": 121.096,
+"end": 121.335,
+"line": 27
+},
+{
+"word": "çalışıyor.",
+"start": 121.356,
+"end": 122.015,
+"line": 27
+},
+{
+"word": "Fenerini",
+"start": 122.422,
+"end": 122.96,
+"line": 28
+},
+{
+"word": "açıyor.",
+"start": 123.007,
+"end": 123.485,
+"line": 28
+},
+{
+"word": "Önünde",
+"start": 123.527,
+"end": 123.945,
+"line": 28
+},
+{
+"word": "kırk",
+"start": 123.982,
+"end": 124.281,
+"line": 28
+},
+{
+"word": "santimlik",
+"start": 124.307,
+"end": 124.905,
+"line": 28
+},
+{
+"word": "bir",
+"start": 124.957,
+"end": 125.196,
+"line": 28
+},
+{
+"word": "boşluk",
+"start": 125.216,
+"end": 125.635,
+"line": 28
+},
+{
+"word": "var.",
+"start": 125.671,
+"end": 125.97,
+"line": 28
+},
+{
+"word": "Üstünde",
+"start": 125.996,
+"end": 126.475,
+"line": 28
+},
+{
+"word": "bir",
+"start": 126.516,
+"end": 126.755,
+"line": 28
+},
+{
+"word": "beton",
+"start": 126.776,
+"end": 127.135,
+"line": 28
+},
+{
+"word": "kiriş.",
+"start": 127.166,
+"end": 127.585,
+"line": 28
+},
+{
+"word": "Ağzına",
+"start": 127.971,
+"end": 128.397,
+"line": 29
+},
+{
+"word": "toz",
+"start": 128.435,
+"end": 128.678,
+"line": 29
+},
+{
+"word": "doluyor,",
+"start": 128.699,
+"end": 129.248,
+"line": 29
+},
+{
+"word": "öksürüyor.",
+"start": 129.296,
+"end": 129.966,
+"line": 29
+},
+{
+"word": "İlk",
+"start": 130.374,
+"end": 130.589,
+"line": 30
+},
+{
+"word": "işi",
+"start": 130.608,
+"end": 130.823,
+"line": 30
+},
+{
+"word": "tişörtünü",
+"start": 130.842,
+"end": 131.38,
+"line": 30
+},
+{
+"word": "çekip",
+"start": 131.427,
+"end": 131.75,
+"line": 30
+},
+{
+"word": "ağzını",
+"start": 131.778,
+"end": 132.155,
+"line": 30
+},
+{
+"word": "ve",
+"start": 132.188,
+"end": 132.349,
+"line": 30
+},
+{
+"word": "burnunu",
+"start": 132.363,
+"end": 132.794,
+"line": 30
+},
+{
+"word": "kapatmak.",
+"start": 132.831,
+"end": 133.37,
+"line": 30
+},
+{
+"word": "Toz",
+"start": 133.417,
+"end": 133.632,
+"line": 30
+},
+{
+"word": "ciğerlerine",
+"start": 133.651,
+"end": 134.297,
+"line": 30
+},
+{
+"word": "dolarsa",
+"start": 134.353,
+"end": 134.783,
+"line": 30
+},
+{
+"word": "nefes",
+"start": 134.821,
+"end": 135.144,
+"line": 30
+},
+{
+"word": "almak",
+"start": 135.172,
+"end": 135.495,
+"line": 30
+},
+{
+"word": "zorlaşır.",
+"start": 135.523,
+"end": 136.061,
+"line": 30
+},
+{
+"word": "Sonra",
+"start": 136.458,
+"end": 136.78,
+"line": 31
+},
+{
+"word": "kendine",
+"start": 136.809,
+"end": 137.238,
+"line": 31
+},
+{
+"word": "bakıyor.",
+"start": 137.276,
+"end": 137.76,
+"line": 31
+},
+{
+"word": "Kanayan",
+"start": 137.802,
+"end": 138.232,
+"line": 31
+},
+{
+"word": "bir",
+"start": 138.269,
+"end": 138.484,
+"line": 31
+},
+{
+"word": "yer",
+"start": 138.503,
+"end": 138.718,
+"line": 31
+},
+{
+"word": "var",
+"start": 138.736,
+"end": 138.951,
+"line": 31
+},
+{
+"word": "mı?",
+"start": 138.97,
+"end": 139.185,
+"line": 31
+},
+{
+"word": "Kolunda",
+"start": 139.204,
+"end": 139.634,
+"line": 31
+},
+{
+"word": "bir",
+"start": 139.671,
+"end": 139.886,
+"line": 31
+},
+{
+"word": "kesik.",
+"start": 139.905,
+"end": 140.281,
+"line": 31
+},
+{
+"word": "Bir",
+"start": 140.314,
+"end": 140.529,
+"line": 31
+},
+{
+"word": "bezle",
+"start": 140.547,
+"end": 140.87,
+"line": 31
+},
+{
+"word": "bastırıyor.",
+"start": 140.898,
+"end": 141.543,
+"line": 31
+},
+{
+"word": "Kıpırdamaya",
+"start": 141.949,
+"end": 142.511,
+"line": 32
+},
+{
+"word": "çalışıyor",
+"start": 142.559,
+"end": 143.027,
+"line": 32
+},
+{
+"word": "ama",
+"start": 143.068,
+"end": 143.255,
+"line": 32
+},
+{
+"word": "üstündeki",
+"start": 143.272,
+"end": 143.739,
+"line": 32
+},
+{
+"word": "taşlar",
+"start": 143.78,
+"end": 144.108,
+"line": 32
+},
+{
+"word": "oynuyor.",
+"start": 144.136,
+"end": 144.557,
+"line": 32
+},
+{
+"word": "Boş",
+"start": 144.944,
+"end": 145.239,
+"line": 33
+},
+{
+"word": "yere",
+"start": 145.265,
+"end": 145.634,
+"line": 33
+},
+{
+"word": "uğraşmak,",
+"start": 145.666,
+"end": 146.405,
+"line": 33
+},
+{
+"word": "enkazı",
+"start": 146.469,
+"end": 146.986,
+"line": 33
+},
+{
+"word": "üstüne",
+"start": 147.031,
+"end": 147.548,
+"line": 33
+},
+{
+"word": "çökertebilir.",
+"start": 147.593,
+"end": 148.627,
+"line": 33
+},
+{
+"word": "Şimdi",
+"start": 149.067,
+"end": 149.359,
+"line": 34
+},
+{
+"word": "asıl",
+"start": 149.384,
+"end": 149.627,
+"line": 34
+},
+{
+"word": "soru",
+"start": 149.648,
+"end": 149.891,
+"line": 34
+},
+{
+"word": "geliyor.",
+"start": 149.912,
+"end": 150.35,
+"line": 34
+},
+{
+"word": "Dışarıda",
+"start": 150.738,
+"end": 151.354,
+"line": 35
+},
+{
+"word": "sesler",
+"start": 151.408,
+"end": 151.887,
+"line": 35
+},
+{
+"word": "var.",
+"start": 151.929,
+"end": 152.271,
+"line": 35
+},
+{
+"word": "Uzaktan",
+"start": 152.301,
+"end": 152.848,
+"line": 35
+},
+{
+"word": "siren.",
+"start": 152.896,
+"end": 153.375,
+"line": 35
+},
+{
+"word": "Birileri",
+"start": 153.417,
+"end": 154.033,
+"line": 35
+},
+{
+"word": "bağırıyor.",
+"start": 154.086,
+"end": 154.84,
+"line": 35
+},
+{
+"word": "Sen",
+"start": 155.255,
+"end": 155.43,
+"line": 36
+},
+{
+"word": "ne",
+"start": 155.445,
+"end": 155.577,
+"line": 36
+},
+{
+"word": "yapardın?",
+"start": 155.588,
+"end": 156.026,
+"line": 36
+},
+{
+"word": "Bağırmak",
+"start": 158.064,
+"end": 158.594,
+"line": 37
+},
+{
+"word": "ilk",
+"start": 158.64,
+"end": 158.876,
+"line": 37
+},
+{
+"word": "akla",
+"start": 158.896,
+"end": 159.191,
+"line": 37
+},
+{
+"word": "gelen",
+"start": 159.216,
+"end": 159.57,
+"line": 37
+},
+{
+"word": "şey.",
+"start": 159.601,
+"end": 159.895,
+"line": 37
+},
+{
+"word": "Ama",
+"start": 159.921,
+"end": 160.156,
+"line": 37
+},
+{
+"word": "bağırmak",
+"start": 160.177,
+"end": 160.707,
+"line": 37
+},
+{
+"word": "hem",
+"start": 160.753,
+"end": 160.989,
+"line": 37
+},
+{
+"word": "toz",
+"start": 161.009,
+"end": 161.245,
+"line": 37
+},
+{
+"word": "yutturur,",
+"start": 161.265,
+"end": 161.854,
+"line": 37
+},
+{
+"word": "hem",
+"start": 161.905,
+"end": 162.141,
+"line": 37
+},
+{
+"word": "de",
+"start": 162.161,
+"end": 162.338,
+"line": 37
+},
+{
+"word": "gücünü",
+"start": 162.353,
+"end": 162.766,
+"line": 37
+},
+{
+"word": "çok",
+"start": 162.802,
+"end": 163.037,
+"line": 37
+},
+{
+"word": "hızlı",
+"start": 163.058,
+"end": 163.411,
+"line": 37
+},
+{
+"word": "bitirir.",
+"start": 163.442,
+"end": 163.972,
+"line": 37
+},
+{
+"word": "Doğrusu:",
+"start": 164.368,
+"end": 164.89,
+"line": 38
+},
+{
+"word": "borulara",
+"start": 164.935,
+"end": 165.457,
+"line": 38
+},
+{
+"word": "ya",
+"start": 165.502,
+"end": 165.676,
+"line": 38
+},
+{
+"word": "da",
+"start": 165.691,
+"end": 165.865,
+"line": 38
+},
+{
+"word": "duvara",
+"start": 165.88,
+"end": 166.286,
+"line": 38
+},
+{
+"word": "vur.",
+"start": 166.321,
+"end": 166.611,
+"line": 38
+},
+{
+"word": "Üç",
+"start": 166.636,
+"end": 166.81,
+"line": 38
+},
+{
+"word": "kere",
+"start": 166.825,
+"end": 167.115,
+"line": 38
+},
+{
+"word": "vur,",
+"start": 167.14,
+"end": 167.43,
+"line": 38
+},
+{
+"word": "dur,",
+"start": 167.455,
+"end": 167.745,
+"line": 38
+},
+{
+"word": "tekrar",
+"start": 167.77,
+"end": 168.176,
+"line": 38
+},
+{
+"word": "üç",
+"start": 168.211,
+"end": 168.385,
+"line": 38
+},
+{
+"word": "kere.",
+"start": 168.4,
+"end": 168.748,
+"line": 38
+},
+{
+"word": "Kurtarma",
+"start": 169.128,
+"end": 169.583,
+"line": 39
+},
+{
+"word": "ekipleri",
+"start": 169.623,
+"end": 170.078,
+"line": 39
+},
+{
+"word": "metal",
+"start": 170.118,
+"end": 170.422,
+"line": 39
+},
+{
+"word": "sesini,",
+"start": 170.448,
+"end": 170.853,
+"line": 39
+},
+{
+"word": "insan",
+"start": 170.888,
+"end": 171.192,
+"line": 39
+},
+{
+"word": "sesinden",
+"start": 171.218,
+"end": 171.673,
+"line": 39
+},
+{
+"word": "çok",
+"start": 171.713,
+"end": 171.915,
+"line": 39
+},
+{
+"word": "daha",
+"start": 171.933,
+"end": 172.186,
+"line": 39
+},
+{
+"word": "uzağa",
+"start": 172.208,
+"end": 172.512,
+"line": 39
+},
+{
+"word": "duyar.",
+"start": 172.538,
+"end": 172.892,
+"line": 39
+},
+{
+"word": "Bağırmayı,",
+"start": 173.273,
+"end": 173.825,
+"line": 40
+},
+{
+"word": "ekip",
+"start": 173.873,
+"end": 174.124,
+"line": 40
+},
+{
+"word": "yakına",
+"start": 174.146,
+"end": 174.498,
+"line": 40
+},
+{
+"word": "gelince",
+"start": 174.528,
+"end": 174.93,
+"line": 40
+},
+{
+"word": "son",
+"start": 174.965,
+"end": 175.166,
+"line": 40
+},
+{
+"word": "çare",
+"start": 175.183,
+"end": 175.434,
+"line": 40
+},
+{
+"word": "olarak",
+"start": 175.456,
+"end": 175.807,
+"line": 40
+},
+{
+"word": "sakla.",
+"start": 175.838,
+"end": 176.189,
+"line": 40
+},
+{
+"word": "Düdüğün",
+"start": 176.57,
+"end": 177.017,
+"line": 41
+},
+{
+"word": "varsa,",
+"start": 177.055,
+"end": 177.446,
+"line": 41
+},
+{
+"word": "en",
+"start": 177.48,
+"end": 177.647,
+"line": 41
+},
+{
+"word": "iyi",
+"start": 177.662,
+"end": 177.885,
+"line": 41
+},
+{
+"word": "araç",
+"start": 177.905,
+"end": 178.184,
+"line": 41
+},
+{
+"word": "o.",
+"start": 178.208,
+"end": 178.375,
+"line": 41
+},
+{
+"word": "Telefonunda",
+"start": 180.54,
+"end": 181.294,
+"line": 42
+},
+{
+"word": "tek",
+"start": 181.36,
+"end": 181.611,
+"line": 42
+},
+{
+"word": "çizgi",
+"start": 181.633,
+"end": 182.011,
+"line": 42
+},
+{
+"word": "şebeke",
+"start": 182.043,
+"end": 182.483,
+"line": 42
+},
+{
+"word": "var.",
+"start": 182.522,
+"end": 182.836,
+"line": 42
+},
+{
+"word": "Pil",
+"start": 182.863,
+"end": 183.115,
+"line": 42
+},
+{
+"word": "yüzde",
+"start": 183.137,
+"end": 183.514,
+"line": 42
+},
+{
+"word": "otuz",
+"start": 183.547,
+"end": 183.861,
+"line": 42
+},
+{
+"word": "bir.",
+"start": 183.888,
+"end": 184.203,
+"line": 42
+},
+{
+"word": "Anneni",
+"start": 184.58,
+"end": 185.026,
+"line": 43
+},
+{
+"word": "aramak",
+"start": 185.064,
+"end": 185.51,
+"line": 43
+},
+{
+"word": "istiyorsun.",
+"start": 185.549,
+"end": 186.313,
+"line": 43
+},
+{
+"word": "Sesini",
+"start": 186.379,
+"end": 186.825,
+"line": 43
+},
+{
+"word": "duymak",
+"start": 186.863,
+"end": 187.309,
+"line": 43
+},
+{
+"word": "istiyorsun.",
+"start": 187.348,
+"end": 188.112,
+"line": 43
+},
+{
+"word": "Sen",
+"start": 188.528,
+"end": 188.731,
+"line": 44
+},
+{
+"word": "ne",
+"start": 188.748,
+"end": 188.901,
+"line": 44
+},
+{
+"word": "yapardın?",
+"start": 188.914,
+"end": 189.421,
+"line": 44
+},
+{
+"word": "Arama",
+"start": 191.465,
+"end": 191.885,
+"line": 45
+},
+{
+"word": "yapma,",
+"start": 191.922,
+"end": 192.412,
+"line": 45
+},
+{
+"word": "mesaj",
+"start": 192.455,
+"end": 192.875,
+"line": 45
+},
+{
+"word": "at.",
+"start": 192.911,
+"end": 193.192,
+"line": 45
+},
+{
+"word": "Depremden",
+"start": 193.566,
+"end": 194.14,
+"line": 46
+},
+{
+"word": "sonra",
+"start": 194.19,
+"end": 194.534,
+"line": 46
+},
+{
+"word": "hatlar",
+"start": 194.564,
+"end": 194.966,
+"line": 46
+},
+{
+"word": "kilitlenir.",
+"start": 195.001,
+"end": 195.69,
+"line": 46
+},
+{
+"word": "Aramalar",
+"start": 195.75,
+"end": 196.267,
+"line": 46
+},
+{
+"word": "çoğu",
+"start": 196.312,
+"end": 196.599,
+"line": 46
+},
+{
+"word": "zaman",
+"start": 196.624,
+"end": 196.968,
+"line": 46
+},
+{
+"word": "bağlanmaz,",
+"start": 196.998,
+"end": 197.63,
+"line": 46
+},
+{
+"word": "ama",
+"start": 197.685,
+"end": 197.914,
+"line": 46
+},
+{
+"word": "kısa",
+"start": 197.934,
+"end": 198.221,
+"line": 46
+},
+{
+"word": "mesaj",
+"start": 198.246,
+"end": 198.591,
+"line": 46
+},
+{
+"word": "sıraya",
+"start": 198.621,
+"end": 199.022,
+"line": 46
+},
+{
+"word": "girer",
+"start": 199.057,
+"end": 199.402,
+"line": 46
+},
+{
+"word": "ve",
+"start": 199.432,
+"end": 199.604,
+"line": 46
+},
+{
+"word": "bir",
+"start": 199.619,
+"end": 199.849,
+"line": 46
+},
+{
+"word": "şekilde",
+"start": 199.869,
+"end": 200.328,
+"line": 46
+},
+{
+"word": "ulaşır.",
+"start": 200.368,
+"end": 200.827,
+"line": 46
+},
+{
+"word": "Mert",
+"start": 201.217,
+"end": 201.647,
+"line": 47
+},
+{
+"word": "yazıyor:",
+"start": 201.684,
+"end": 202.459,
+"line": 47
+},
+{
+"word": "\"Enkaz",
+"start": 202.526,
+"end": 203.128,
+"line": 47
+},
+{
+"word": "altındayım.",
+"start": 203.18,
+"end": 204.212,
+"line": 47
+},
+{
+"word": "Yaşıyorum.",
+"start": 204.302,
+"end": 205.248,
+"line": 47
+},
+{
+"word": "Bina:",
+"start": 205.331,
+"end": 205.847,
+"line": 47
+},
+{
+"word": "Çiçek",
+"start": 205.891,
+"end": 206.408,
+"line": 47
+},
+{
+"word": "Apartmanı,",
+"start": 206.452,
+"end": 207.399,
+"line": 47
+},
+{
+"word": "dördüncü",
+"start": 207.481,
+"end": 208.255,
+"line": 47
+},
+{
+"word": "kat,",
+"start": 208.322,
+"end": 208.752,
+"line": 47
+},
+{
+"word": "arka",
+"start": 208.79,
+"end": 209.22,
+"line": 47
+},
+{
+"word": "taraf.\"",
+"start": 209.257,
+"end": 209.945,
+"line": 47
+},
+{
+"word": "Adres.",
+"start": 210.355,
+"end": 211.039,
+"line": 48
+},
+{
+"word": "Kat.",
+"start": 211.099,
+"end": 211.587,
+"line": 48
+},
+{
+"word": "Yön.",
+"start": 211.63,
+"end": 212.118,
+"line": 48
+},
+{
+"word": "Kurtarıcılara",
+"start": 212.161,
+"end": 213.529,
+"line": 48
+},
+{
+"word": "en",
+"start": 213.648,
+"end": 213.941,
+"line": 48
+},
+{
+"word": "çok",
+"start": 213.967,
+"end": 214.358,
+"line": 48
+},
+{
+"word": "bunlar",
+"start": 214.392,
+"end": 215.076,
+"line": 48
+},
+{
+"word": "lazım.",
+"start": 215.135,
+"end": 215.82,
+"line": 48
+},
+{
+"word": "Sonra",
+"start": 216.229,
+"end": 216.531,
+"line": 49
+},
+{
+"word": "ekran",
+"start": 216.557,
+"end": 216.859,
+"line": 49
+},
+{
+"word": "parlaklığını",
+"start": 216.885,
+"end": 217.54,
+"line": 49
+},
+{
+"word": "en",
+"start": 217.596,
+"end": 217.747,
+"line": 49
+},
+{
+"word": "düşüğe",
+"start": 217.761,
+"end": 218.113,
+"line": 49
+},
+{
+"word": "çekiyor,",
+"start": 218.143,
+"end": 218.596,
+"line": 49
+},
+{
+"word": "gereksiz",
+"start": 218.636,
+"end": 219.089,
+"line": 49
+},
+{
+"word": "her",
+"start": 219.128,
+"end": 219.329,
+"line": 49
+},
+{
+"word": "şeyi",
+"start": 219.347,
+"end": 219.598,
+"line": 49
+},
+{
+"word": "kapatıyor.",
+"start": 219.62,
+"end": 220.174,
+"line": 49
+},
+{
+"word": "Bu",
+"start": 220.572,
+"end": 220.735,
+"line": 50
+},
+{
+"word": "telefon,",
+"start": 220.749,
+"end": 221.237,
+"line": 50
+},
+{
+"word": "onun",
+"start": 221.279,
+"end": 221.55,
+"line": 50
+},
+{
+"word": "sesi.",
+"start": 221.574,
+"end": 221.899,
+"line": 50
+},
+{
+"word": "Pili",
+"start": 221.927,
+"end": 222.198,
+"line": 50
+},
+{
+"word": "bitmemeli.",
+"start": 222.222,
+"end": 222.818,
+"line": 50
+},
+{
+"word": "Saat",
+"start": 225.02,
+"end": 225.328,
+"line": 51
+},
+{
+"word": "geçmek",
+"start": 225.355,
+"end": 225.786,
+"line": 51
+},
+{
+"word": "bilmiyor.",
+"start": 225.823,
+"end": 226.439,
+"line": 51
+},
+{
+"word": "Dışarıdan",
+"start": 226.843,
+"end": 227.485,
+"line": 52
+},
+{
+"word": "kepçe",
+"start": 227.541,
+"end": 227.926,
+"line": 52
+},
+{
+"word": "sesleri",
+"start": 227.96,
+"end": 228.474,
+"line": 52
+},
+{
+"word": "geliyor,",
+"start": 228.518,
+"end": 229.096,
+"line": 52
+},
+{
+"word": "sonra",
+"start": 229.146,
+"end": 229.532,
+"line": 52
+},
+{
+"word": "kesiliyor.",
+"start": 229.565,
+"end": 230.272,
+"line": 52
+},
+{
+"word": "Sonra",
+"start": 230.333,
+"end": 230.718,
+"line": 52
+},
+{
+"word": "yine",
+"start": 230.752,
+"end": 231.073,
+"line": 52
+},
+{
+"word": "başlıyor.",
+"start": 231.101,
+"end": 231.743,
+"line": 52
+},
+{
+"word": "Mert",
+"start": 232.149,
+"end": 232.458,
+"line": 53
+},
+{
+"word": "her",
+"start": 232.485,
+"end": 232.732,
+"line": 53
+},
+{
+"word": "on",
+"start": 232.754,
+"end": 232.939,
+"line": 53
+},
+{
+"word": "beş",
+"start": 232.955,
+"end": 233.202,
+"line": 53
+},
+{
+"word": "dakikada",
+"start": 233.224,
+"end": 233.78,
+"line": 53
+},
+{
+"word": "bir,",
+"start": 233.828,
+"end": 234.137,
+"line": 53
+},
+{
+"word": "borulara",
+"start": 234.164,
+"end": 234.72,
+"line": 53
+},
+{
+"word": "üçer",
+"start": 234.769,
+"end": 235.078,
+"line": 53
+},
+{
+"word": "kez",
+"start": 235.105,
+"end": 235.352,
+"line": 53
+},
+{
+"word": "vuruyor.",
+"start": 235.373,
+"end": 235.93,
+"line": 53
+},
+{
+"word": "Boğazı",
+"start": 236.328,
+"end": 236.876,
+"line": 54
+},
+{
+"word": "kurumuş.",
+"start": 236.924,
+"end": 237.628,
+"line": 54
+},
+{
+"word": "Su",
+"start": 237.689,
+"end": 237.924,
+"line": 54
+},
+{
+"word": "yok.",
+"start": 237.945,
+"end": 238.336,
+"line": 54
+},
+{
+"word": "Ama",
+"start": 238.72,
+"end": 238.944,
+"line": 55
+},
+{
+"word": "aklına",
+"start": 238.963,
+"end": 239.355,
+"line": 55
+},
+{
+"word": "bir",
+"start": 239.389,
+"end": 239.612,
+"line": 55
+},
+{
+"word": "şey",
+"start": 239.632,
+"end": 239.856,
+"line": 55
+},
+{
+"word": "geliyor.",
+"start": 239.875,
+"end": 240.379,
+"line": 55
+},
+{
+"word": "Yatağın",
+"start": 240.422,
+"end": 240.87,
+"line": 55
+},
+{
+"word": "yanında,",
+"start": 240.909,
+"end": 241.412,
+"line": 55
+},
+{
+"word": "her",
+"start": 241.456,
+"end": 241.68,
+"line": 55
+},
+{
+"word": "gece",
+"start": 241.699,
+"end": 241.979,
+"line": 55
+},
+{
+"word": "koyduğu",
+"start": 242.003,
+"end": 242.45,
+"line": 55
+},
+{
+"word": "yarım",
+"start": 242.489,
+"end": 242.825,
+"line": 55
+},
+{
+"word": "litrelik",
+"start": 242.854,
+"end": 243.357,
+"line": 55
+},
+{
+"word": "su",
+"start": 243.401,
+"end": 243.569,
+"line": 55
+},
+{
+"word": "şişesi.",
+"start": 243.584,
+"end": 244.031,
+"line": 55
+},
+{
+"word": "Elini",
+"start": 244.42,
+"end": 244.753,
+"line": 56
+},
+{
+"word": "taşların",
+"start": 244.782,
+"end": 245.282,
+"line": 56
+},
+{
+"word": "arasından",
+"start": 245.326,
+"end": 245.881,
+"line": 56
+},
+{
+"word": "uzatıyor.",
+"start": 245.929,
+"end": 246.485,
+"line": 56
+},
+{
+"word": "Parmakları",
+"start": 246.533,
+"end": 247.144,
+"line": 56
+},
+{
+"word": "plastiğe",
+"start": 247.197,
+"end": 247.697,
+"line": 56
+},
+{
+"word": "değiyor.",
+"start": 247.741,
+"end": 248.241,
+"line": 56
+},
+{
+"word": "Sen",
+"start": 248.634,
+"end": 248.829,
+"line": 57
+},
+{
+"word": "ne",
+"start": 248.846,
+"end": 248.993,
+"line": 57
+},
+{
+"word": "yapardın?",
+"start": 249.006,
+"end": 249.495,
+"line": 57
+},
+{
+"word": "Hepsini",
+"start": 249.537,
+"end": 249.928,
+"line": 57
+},
+{
+"word": "bir",
+"start": 249.962,
+"end": 250.157,
+"line": 57
+},
+{
+"word": "dikişte",
+"start": 250.174,
+"end": 250.565,
+"line": 57
+},
+{
+"word": "içer",
+"start": 250.599,
+"end": 250.844,
+"line": 57
+},
+{
+"word": "miydin?",
+"start": 250.865,
+"end": 251.256,
+"line": 57
+},
+{
+"word": "Hayır.",
+"start": 253.29,
+"end": 253.742,
+"line": 58
+},
+{
+"word": "İnsan",
+"start": 253.781,
+"end": 254.169,
+"line": 58
+},
+{
+"word": "susuz",
+"start": 254.202,
+"end": 254.59,
+"line": 58
+},
+{
+"word": "yaklaşık",
+"start": 254.624,
+"end": 255.205,
+"line": 58
+},
+{
+"word": "üç",
+"start": 255.255,
+"end": 255.449,
+"line": 58
+},
+{
+"word": "gün",
+"start": 255.466,
+"end": 255.724,
+"line": 58
+},
+{
+"word": "dayanabilir.",
+"start": 255.747,
+"end": 256.586,
+"line": 58
+},
+{
+"word": "Ama",
+"start": 256.659,
+"end": 256.917,
+"line": 58
+},
+{
+"word": "ne",
+"start": 256.94,
+"end": 257.134,
+"line": 58
+},
+{
+"word": "kadar",
+"start": 257.15,
+"end": 257.538,
+"line": 58
+},
+{
+"word": "kalacağını",
+"start": 257.571,
+"end": 258.282,
+"line": 58
+},
+{
+"word": "bilmiyorsun.",
+"start": 258.344,
+"end": 259.183,
+"line": 58
+},
+{
+"word": "Küçük",
+"start": 259.606,
+"end": 259.991,
+"line": 59
+},
+{
+"word": "yudumlar.",
+"start": 260.025,
+"end": 260.667,
+"line": 59
+},
+{
+"word": "Sadece",
+"start": 260.723,
+"end": 261.172,
+"line": 59
+},
+{
+"word": "dudaklarını",
+"start": 261.211,
+"end": 261.981,
+"line": 59
+},
+{
+"word": "ıslatacak",
+"start": 262.048,
+"end": 262.69,
+"line": 59
+},
+{
+"word": "kadar.",
+"start": 262.746,
+"end": 263.196,
+"line": 59
+},
+{
+"word": "Şişeyi",
+"start": 263.235,
+"end": 263.684,
+"line": 59
+},
+{
+"word": "bitirme,",
+"start": 263.723,
+"end": 264.301,
+"line": 59
+},
+{
+"word": "taksim",
+"start": 264.351,
+"end": 264.801,
+"line": 59
+},
+{
+"word": "et.",
+"start": 264.84,
+"end": 265.097,
+"line": 59
+},
+{
+"word": "Mert",
+"start": 265.469,
+"end": 265.752,
+"line": 60
+},
+{
+"word": "ilk",
+"start": 265.777,
+"end": 266.003,
+"line": 60
+},
+{
+"word": "yudumu",
+"start": 266.023,
+"end": 266.419,
+"line": 60
+},
+{
+"word": "alıyor.",
+"start": 266.453,
+"end": 266.906,
+"line": 60
+},
+{
+"word": "Hayatında",
+"start": 266.945,
+"end": 267.511,
+"line": 60
+},
+{
+"word": "içtiği",
+"start": 267.56,
+"end": 267.956,
+"line": 60
+},
+{
+"word": "en",
+"start": 267.991,
+"end": 268.16,
+"line": 60
+},
+{
+"word": "güzel",
+"start": 268.175,
+"end": 268.514,
+"line": 60
+},
+{
+"word": "su.",
+"start": 268.544,
+"end": 268.77,
+"line": 60
+},
+{
+"word": "Bir",
+"start": 270.94,
+"end": 271.187,
+"line": 61
+},
+{
+"word": "gün",
+"start": 271.208,
+"end": 271.455,
+"line": 61
+},
+{
+"word": "oldu.",
+"start": 271.477,
+"end": 271.847,
+"line": 61
+},
+{
+"word": "Karanlıkta",
+"start": 272.229,
+"end": 272.918,
+"line": 62
+},
+{
+"word": "zaman",
+"start": 272.978,
+"end": 273.354,
+"line": 62
+},
+{
+"word": "kayboluyor.",
+"start": 273.387,
+"end": 274.138,
+"line": 62
+},
+{
+"word": "Uyuyor,",
+"start": 274.204,
+"end": 274.705,
+"line": 62
+},
+{
+"word": "uyanıyor,",
+"start": 274.749,
+"end": 275.375,
+"line": 62
+},
+{
+"word": "yine",
+"start": 275.43,
+"end": 275.743,
+"line": 62
+},
+{
+"word": "vuruyor.",
+"start": 275.77,
+"end": 276.334,
+"line": 62
+},
+{
+"word": "Bir",
+"start": 276.733,
+"end": 277.012,
+"line": 63
+},
+{
+"word": "an",
+"start": 277.036,
+"end": 277.245,
+"line": 63
+},
+{
+"word": "korku",
+"start": 277.263,
+"end": 277.681,
+"line": 63
+},
+{
+"word": "boğazına",
+"start": 277.717,
+"end": 278.344,
+"line": 63
+},
+{
+"word": "çıkıyor.",
+"start": 278.398,
+"end": 279.025,
+"line": 63
+},
+{
+"word": "Nefesi",
+"start": 279.08,
+"end": 279.567,
+"line": 63
+},
+{
+"word": "hızlanıyor.",
+"start": 279.609,
+"end": 280.445,
+"line": 63
+},
+{
+"word": "Ya",
+"start": 280.518,
+"end": 280.727,
+"line": 63
+},
+{
+"word": "kimse",
+"start": 280.745,
+"end": 281.163,
+"line": 63
+},
+{
+"word": "gelmezse?",
+"start": 281.199,
+"end": 281.895,
+"line": 63
+},
+{
+"word": "Panik,",
+"start": 282.306,
+"end": 282.767,
+"line": 64
+},
+{
+"word": "enkaz",
+"start": 282.807,
+"end": 283.202,
+"line": 64
+},
+{
+"word": "altında",
+"start": 283.237,
+"end": 283.764,
+"line": 64
+},
+{
+"word": "ikinci",
+"start": 283.81,
+"end": 284.271,
+"line": 64
+},
+{
+"word": "düşmandır.",
+"start": 284.311,
+"end": 285.035,
+"line": 64
+},
+{
+"word": "Hızlı",
+"start": 285.098,
+"end": 285.493,
+"line": 64
+},
+{
+"word": "nefes",
+"start": 285.528,
+"end": 285.923,
+"line": 64
+},
+{
+"word": "daha",
+"start": 285.957,
+"end": 286.287,
+"line": 64
+},
+{
+"word": "çok",
+"start": 286.315,
+"end": 286.579,
+"line": 64
+},
+{
+"word": "oksijen",
+"start": 286.602,
+"end": 287.129,
+"line": 64
+},
+{
+"word": "harcar,",
+"start": 287.175,
+"end": 287.702,
+"line": 64
+},
+{
+"word": "daha",
+"start": 287.747,
+"end": 288.077,
+"line": 64
+},
+{
+"word": "çok",
+"start": 288.105,
+"end": 288.369,
+"line": 64
+},
+{
+"word": "toz",
+"start": 288.392,
+"end": 288.655,
+"line": 64
+},
+{
+"word": "çeker,",
+"start": 288.678,
+"end": 289.139,
+"line": 64
+},
+{
+"word": "seni",
+"start": 289.179,
+"end": 289.509,
+"line": 64
+},
+{
+"word": "daha",
+"start": 289.537,
+"end": 289.867,
+"line": 64
+},
+{
+"word": "çabuk",
+"start": 289.895,
+"end": 290.29,
+"line": 64
+},
+{
+"word": "yorar.",
+"start": 290.325,
+"end": 290.786,
+"line": 64
+},
+{
+"word": "Mert",
+"start": 291.176,
+"end": 291.461,
+"line": 65
+},
+{
+"word": "dörde",
+"start": 291.486,
+"end": 291.829,
+"line": 65
+},
+{
+"word": "kadar",
+"start": 291.858,
+"end": 292.201,
+"line": 65
+},
+{
+"word": "sayarak",
+"start": 292.231,
+"end": 292.687,
+"line": 65
+},
+{
+"word": "nefes",
+"start": 292.727,
+"end": 293.069,
+"line": 65
+},
+{
+"word": "alıyor,",
+"start": 293.099,
+"end": 293.556,
+"line": 65
+},
+{
+"word": "dörde",
+"start": 293.595,
+"end": 293.938,
+"line": 65
+},
+{
+"word": "kadar",
+"start": 293.968,
+"end": 294.31,
+"line": 65
+},
+{
+"word": "tutuyor,",
+"start": 294.34,
+"end": 294.854,
+"line": 65
+},
+{
+"word": "dörde",
+"start": 294.898,
+"end": 295.241,
+"line": 65
+},
+{
+"word": "kadar",
+"start": 295.27,
+"end": 295.613,
+"line": 65
+},
+{
+"word": "veriyor.",
+"start": 295.643,
+"end": 296.156,
+"line": 65
+},
+{
+"word": "Kafasında",
+"start": 296.551,
+"end": 297.142,
+"line": 66
+},
+{
+"word": "plan",
+"start": 297.193,
+"end": 297.489,
+"line": 66
+},
+{
+"word": "yapıyor:",
+"start": 297.515,
+"end": 298.046,
+"line": 66
+},
+{
+"word": "kurtulunca",
+"start": 298.093,
+"end": 298.743,
+"line": 66
+},
+{
+"word": "ilk",
+"start": 298.799,
+"end": 299.036,
+"line": 66
+},
+{
+"word": "ne",
+"start": 299.056,
+"end": 299.234,
+"line": 66
+},
+{
+"word": "yiyeceğim?",
+"start": 299.249,
+"end": 299.899,
+"line": 66
+},
+{
+"word": "Kime",
+"start": 299.956,
+"end": 300.251,
+"line": 66
+},
+{
+"word": "sarılacağım?",
+"start": 300.277,
+"end": 301.045,
+"line": 66
+},
+{
+"word": "Hayatta",
+"start": 301.462,
+"end": 301.923,
+"line": 67
+},
+{
+"word": "kalanların",
+"start": 301.963,
+"end": 302.596,
+"line": 67
+},
+{
+"word": "ortak",
+"start": 302.651,
+"end": 302.997,
+"line": 67
+},
+{
+"word": "noktası",
+"start": 303.027,
+"end": 303.487,
+"line": 67
+},
+{
+"word": "çoğu",
+"start": 303.527,
+"end": 303.815,
+"line": 67
+},
+{
+"word": "zaman",
+"start": 303.84,
+"end": 304.186,
+"line": 67
+},
+{
+"word": "güç",
+"start": 304.216,
+"end": 304.446,
+"line": 67
+},
+{
+"word": "değil,",
+"start": 304.466,
+"end": 304.869,
+"line": 67
+},
+{
+"word": "umut.",
+"start": 304.904,
+"end": 305.25,
+"line": 67
+},
+{
+"word": "İkinci",
+"start": 307.43,
+"end": 308.002,
+"line": 68
+},
+{
+"word": "gün.",
+"start": 308.052,
+"end": 308.46,
+"line": 68
+},
+{
+"word": "Pil",
+"start": 308.496,
+"end": 308.823,
+"line": 68
+},
+{
+"word": "yüzde",
+"start": 308.851,
+"end": 309.342,
+"line": 68
+},
+{
+"word": "dokuz.",
+"start": 309.384,
+"end": 309.956,
+"line": 68
+},
+{
+"word": "Ve",
+"start": 310.356,
+"end": 310.546,
+"line": 69
+},
+{
+"word": "birden,",
+"start": 310.563,
+"end": 311.071,
+"line": 69
+},
+{
+"word": "çok",
+"start": 311.115,
+"end": 311.369,
+"line": 69
+},
+{
+"word": "yakından",
+"start": 311.391,
+"end": 311.962,
+"line": 69
+},
+{
+"word": "bir",
+"start": 312.012,
+"end": 312.266,
+"line": 69
+},
+{
+"word": "ses:",
+"start": 312.288,
+"end": 312.605,
+"line": 69
+},
+{
+"word": "\"Sesimi",
+"start": 312.633,
+"end": 313.141,
+"line": 69
+},
+{
+"word": "duyan",
+"start": 313.185,
+"end": 313.566,
+"line": 69
+},
+{
+"word": "var",
+"start": 313.599,
+"end": 313.853,
+"line": 69
+},
+{
+"word": "mı?\"",
+"start": 313.875,
+"end": 314.192,
+"line": 69
+},
+{
+"word": "Ardından",
+"start": 314.57,
+"end": 315.226,
+"line": 70
+},
+{
+"word": "bir",
+"start": 315.283,
+"end": 315.574,
+"line": 70
+},
+{
+"word": "sessizlik.",
+"start": 315.6,
+"end": 316.401,
+"line": 70
+},
+{
+"word": "Herkes",
+"start": 316.471,
+"end": 316.981,
+"line": 70
+},
+{
+"word": "susuyor.",
+"start": 317.026,
+"end": 317.681,
+"line": 70
+},
+{
+"word": "Bu,",
+"start": 317.739,
+"end": 318.03,
+"line": 70
+},
+{
+"word": "kurtarma",
+"start": 318.055,
+"end": 318.711,
+"line": 70
+},
+{
+"word": "ekiplerinin",
+"start": 318.768,
+"end": 319.643,
+"line": 70
+},
+{
+"word": "sessizlik",
+"start": 319.719,
+"end": 320.448,
+"line": 70
+},
+{
+"word": "anı.",
+"start": 320.511,
+"end": 320.875,
+"line": 70
+},
+{
+"word": "Dinliyorlar.",
+"start": 321.257,
+"end": 321.961,
+"line": 71
+},
+{
+"word": "Sen",
+"start": 322.372,
+"end": 322.545,
+"line": 72
+},
+{
+"word": "ne",
+"start": 322.56,
+"end": 322.689,
+"line": 72
+},
+{
+"word": "yapardın?",
+"start": 322.701,
+"end": 323.132,
+"line": 72
+},
+{
+"word": "Şimdi",
+"start": 325.17,
+"end": 325.7,
+"line": 73
+},
+{
+"word": "zamanı.",
+"start": 325.747,
+"end": 326.454,
+"line": 73
+},
+{
+"word": "Bütün",
+"start": 326.515,
+"end": 327.046,
+"line": 73
+},
+{
+"word": "gücünle",
+"start": 327.092,
+"end": 327.799,
+"line": 73
+},
+{
+"word": "borulara",
+"start": 327.86,
+"end": 328.656,
+"line": 73
+},
+{
+"word": "vur.",
+"start": 328.725,
+"end": 329.167,
+"line": 73
+},
+{
+"word": "Ve",
+"start": 329.206,
+"end": 329.471,
+"line": 73
+},
+{
+"word": "şimdi,",
+"start": 329.494,
+"end": 330.113,
+"line": 73
+},
+{
+"word": "ancak",
+"start": 330.166,
+"end": 330.697,
+"line": 73
+},
+{
+"word": "şimdi,",
+"start": 330.743,
+"end": 331.362,
+"line": 73
+},
+{
+"word": "bağır.",
+"start": 331.415,
+"end": 332.034,
+"line": 73
+},
+{
+"word": "\"Buradayım!",
+"start": 332.438,
+"end": 333.23,
+"line": 74
+},
+{
+"word": "Dördüncü",
+"start": 333.299,
+"end": 333.892,
+"line": 74
+},
+{
+"word": "kat,",
+"start": 333.944,
+"end": 334.274,
+"line": 74
+},
+{
+"word": "arka",
+"start": 334.303,
+"end": 334.633,
+"line": 74
+},
+{
+"word": "taraf!\"",
+"start": 334.661,
+"end": 335.189,
+"line": 74
+},
+{
+"word": "Bir",
+"start": 335.585,
+"end": 335.838,
+"line": 75
+},
+{
+"word": "köpek",
+"start": 335.86,
+"end": 336.24,
+"line": 75
+},
+{
+"word": "havlıyor.",
+"start": 336.273,
+"end": 336.907,
+"line": 75
+},
+{
+"word": "Arama",
+"start": 336.962,
+"end": 337.342,
+"line": 75
+},
+{
+"word": "köpeği",
+"start": 337.375,
+"end": 337.818,
+"line": 75
+},
+{
+"word": "seni",
+"start": 337.857,
+"end": 338.174,
+"line": 75
+},
+{
+"word": "buldu.",
+"start": 338.201,
+"end": 338.644,
+"line": 75
+},
+{
+"word": "Bir",
+"start": 339.033,
+"end": 339.403,
+"line": 76
+},
+{
+"word": "ses:",
+"start": 339.435,
+"end": 339.898,
+"line": 76
+},
+{
+"word": "\"Seni",
+"start": 339.938,
+"end": 340.493,
+"line": 76
+},
+{
+"word": "duyduk!",
+"start": 340.542,
+"end": 341.282,
+"line": 76
+},
+{
+"word": "Adın",
+"start": 341.346,
+"end": 341.809,
+"line": 76
+},
+{
+"word": "ne?\"",
+"start": 341.849,
+"end": 342.312,
+"line": 76
+},
+{
+"word": "\"Mert!\"",
+"start": 342.702,
+"end": 343.448,
+"line": 77
+},
+{
+"word": "\"Mert,",
+"start": 343.863,
+"end": 344.303,
+"line": 78
+},
+{
+"word": "sakın",
+"start": 344.341,
+"end": 344.717,
+"line": 78
+},
+{
+"word": "kıpırdama.",
+"start": 344.75,
+"end": 345.441,
+"line": 78
+},
+{
+"word": "Geliyoruz.\"",
+"start": 345.501,
+"end": 346.254,
+"line": 78
+},
+{
+"word": "Kazmak",
+"start": 348.47,
+"end": 348.84,
+"line": 79
+},
+{
+"word": "saatler",
+"start": 348.872,
+"end": 349.296,
+"line": 79
+},
+{
+"word": "sürüyor.",
+"start": 349.332,
+"end": 349.808,
+"line": 79
+},
+{
+"word": "Kurtarıcılar",
+"start": 349.85,
+"end": 350.537,
+"line": 79
+},
+{
+"word": "betonu",
+"start": 350.597,
+"end": 350.967,
+"line": 79
+},
+{
+"word": "milim",
+"start": 351.0,
+"end": 351.317,
+"line": 79
+},
+{
+"word": "milim",
+"start": 351.345,
+"end": 351.662,
+"line": 79
+},
+{
+"word": "kesiyor.",
+"start": 351.69,
+"end": 352.166,
+"line": 79
+},
+{
+"word": "Bir",
+"start": 352.557,
+"end": 352.814,
+"line": 80
+},
+{
+"word": "ışık",
+"start": 352.837,
+"end": 353.159,
+"line": 80
+},
+{
+"word": "huzmesi.",
+"start": 353.187,
+"end": 353.766,
+"line": 80
+},
+{
+"word": "Sonra",
+"start": 353.816,
+"end": 354.203,
+"line": 80
+},
+{
+"word": "bir",
+"start": 354.236,
+"end": 354.494,
+"line": 80
+},
+{
+"word": "el.",
+"start": 354.516,
+"end": 354.774,
+"line": 80
+},
+{
+"word": "Mert'in",
+"start": 355.146,
+"end": 355.625,
+"line": 81
+},
+{
+"word": "bacağının",
+"start": 355.666,
+"end": 356.264,
+"line": 81
+},
+{
+"word": "üstünde",
+"start": 356.316,
+"end": 356.795,
+"line": 81
+},
+{
+"word": "hâlâ",
+"start": 356.836,
+"end": 357.136,
+"line": 81
+},
+{
+"word": "bir",
+"start": 357.162,
+"end": 357.401,
+"line": 81
+},
+{
+"word": "kiriş",
+"start": 357.422,
+"end": 357.78,
+"line": 81
+},
+{
+"word": "var.",
+"start": 357.812,
+"end": 358.111,
+"line": 81
+},
+{
+"word": "Saatlerdir.",
+"start": 358.137,
+"end": 358.855,
+"line": 81
+},
+{
+"word": "Sen",
+"start": 359.267,
+"end": 359.436,
+"line": 82
+},
+{
+"word": "olsan",
+"start": 359.45,
+"end": 359.703,
+"line": 82
+},
+{
+"word": "ne",
+"start": 359.725,
+"end": 359.851,
+"line": 82
+},
+{
+"word": "yapardın?",
+"start": 359.862,
+"end": 360.284,
+"line": 82
+},
+{
+"word": "Hemen",
+"start": 360.32,
+"end": 360.573,
+"line": 82
+},
+{
+"word": "çekip",
+"start": 360.595,
+"end": 360.848,
+"line": 82
+},
+{
+"word": "çıkmaya",
+"start": 360.87,
+"end": 361.207,
+"line": 82
+},
+{
+"word": "çalışır",
+"start": 361.236,
+"end": 361.573,
+"line": 82
+},
+{
+"word": "mıydın?",
+"start": 361.603,
+"end": 361.94,
+"line": 82
+},
+{
+"word": "Hayır.",
+"start": 363.969,
+"end": 364.391,
+"line": 83
+},
+{
+"word": "Uzun",
+"start": 364.427,
+"end": 364.729,
+"line": 83
+},
+{
+"word": "süre",
+"start": 364.755,
+"end": 365.056,
+"line": 83
+},
+{
+"word": "ezilen",
+"start": 365.082,
+"end": 365.504,
+"line": 83
+},
+{
+"word": "bir",
+"start": 365.541,
+"end": 365.782,
+"line": 83
+},
+{
+"word": "uzuv",
+"start": 365.803,
+"end": 366.104,
+"line": 83
+},
+{
+"word": "birden",
+"start": 366.13,
+"end": 366.552,
+"line": 83
+},
+{
+"word": "serbest",
+"start": 366.588,
+"end": 367.07,
+"line": 83
+},
+{
+"word": "kalırsa,",
+"start": 367.112,
+"end": 367.654,
+"line": 83
+},
+{
+"word": "kana",
+"start": 367.702,
+"end": 368.003,
+"line": 83
+},
+{
+"word": "zararlı",
+"start": 368.029,
+"end": 368.511,
+"line": 83
+},
+{
+"word": "maddeler",
+"start": 368.553,
+"end": 369.095,
+"line": 83
+},
+{
+"word": "karışabilir.",
+"start": 369.142,
+"end": 369.925,
+"line": 83
+},
+{
+"word": "Buna",
+"start": 369.993,
+"end": 370.295,
+"line": 83
+},
+{
+"word": "ezilme",
+"start": 370.321,
+"end": 370.743,
+"line": 83
+},
+{
+"word": "sendromu",
+"start": 370.779,
+"end": 371.321,
+"line": 83
+},
+{
+"word": "denir.",
+"start": 371.369,
+"end": 371.79,
+"line": 83
+},
+{
+"word": "Bu",
+"start": 372.177,
+"end": 372.377,
+"line": 84
+},
+{
+"word": "yüzden",
+"start": 372.394,
+"end": 372.861,
+"line": 84
+},
+{
+"word": "kurtarıcılar",
+"start": 372.902,
+"end": 373.768,
+"line": 84
+},
+{
+"word": "çoğu",
+"start": 373.844,
+"end": 374.177,
+"line": 84
+},
+{
+"word": "zaman",
+"start": 374.206,
+"end": 374.606,
+"line": 84
+},
+{
+"word": "önce",
+"start": 374.641,
+"end": 374.974,
+"line": 84
+},
+{
+"word": "serum",
+"start": 375.003,
+"end": 375.403,
+"line": 84
+},
+{
+"word": "takar,",
+"start": 375.438,
+"end": 375.905,
+"line": 84
+},
+{
+"word": "sonra",
+"start": 375.945,
+"end": 376.345,
+"line": 84
+},
+{
+"word": "yükü",
+"start": 376.38,
+"end": 376.713,
+"line": 84
+},
+{
+"word": "kaldırır.",
+"start": 376.742,
+"end": 377.409,
+"line": 84
+},
+{
+"word": "Onlara",
+"start": 377.467,
+"end": 377.934,
+"line": 84
+},
+{
+"word": "güven,",
+"start": 377.974,
+"end": 378.441,
+"line": 84
+},
+{
+"word": "acele",
+"start": 378.481,
+"end": 378.881,
+"line": 84
+},
+{
+"word": "etme.",
+"start": 378.916,
+"end": 379.316,
+"line": 84
+},
+{
+"word": "Yetmiş",
+"start": 379.701,
+"end": 380.181,
+"line": 85
+},
+{
+"word": "iki",
+"start": 380.223,
+"end": 380.497,
+"line": 85
+},
+{
+"word": "saat",
+"start": 380.521,
+"end": 380.863,
+"line": 85
+},
+{
+"word": "sonra",
+"start": 380.893,
+"end": 381.304,
+"line": 85
+},
+{
+"word": "Mert",
+"start": 381.34,
+"end": 381.683,
+"line": 85
+},
+{
+"word": "sedyede,",
+"start": 381.713,
+"end": 382.329,
+"line": 85
+},
+{
+"word": "gün",
+"start": 382.383,
+"end": 382.657,
+"line": 85
+},
+{
+"word": "ışığında.",
+"start": 382.681,
+"end": 383.366,
+"line": 85
+},
+{
+"word": "Gözleri",
+"start": 383.776,
+"end": 384.313,
+"line": 86
+},
+{
+"word": "kamaşıyor.",
+"start": 384.36,
+"end": 385.098,
+"line": 86
+},
+{
+"word": "Ama",
+"start": 385.162,
+"end": 385.43,
+"line": 86
+},
+{
+"word": "yaşıyor.",
+"start": 385.454,
+"end": 386.057,
+"line": 86
+},
+{
+"word": "Toparlayalım.",
+"start": 388.26,
+"end": 388.878,
+"line": 87
+},
+{
+"word": "Sarsıntıda",
+"start": 389.282,
+"end": 390.005,
+"line": 88
+},
+{
+"word": "koşma:",
+"start": 390.068,
+"end": 390.529,
+"line": 88
+},
+{
+"word": "çök,",
+"start": 390.569,
+"end": 390.898,
+"line": 88
+},
+{
+"word": "kapan,",
+"start": 390.926,
+"end": 391.387,
+"line": 88
+},
+{
+"word": "tutun.",
+"start": 391.427,
+"end": 391.887,
+"line": 88
+},
+{
+"word": "Enkaz",
+"start": 392.277,
+"end": 392.555,
+"line": 89
+},
+{
+"word": "altında",
+"start": 392.579,
+"end": 392.95,
+"line": 89
+},
+{
+"word": "ateş",
+"start": 392.982,
+"end": 393.214,
+"line": 89
+},
+{
+"word": "yakma.",
+"start": 393.234,
+"end": 393.559,
+"line": 89
+},
+{
+"word": "Ağzını",
+"start": 393.937,
+"end": 394.359,
+"line": 90
+},
+{
+"word": "kapat,",
+"start": 394.396,
+"end": 394.818,
+"line": 90
+},
+{
+"word": "bağırma,",
+"start": 394.855,
+"end": 395.398,
+"line": 90
+},
+{
+"word": "borulara",
+"start": 395.446,
+"end": 395.989,
+"line": 90
+},
+{
+"word": "üçer",
+"start": 396.036,
+"end": 396.337,
+"line": 90
+},
+{
+"word": "kez",
+"start": 396.364,
+"end": 396.605,
+"line": 90
+},
+{
+"word": "vur.",
+"start": 396.626,
+"end": 396.928,
+"line": 90
+},
+{
+"word": "Arama",
+"start": 397.304,
+"end": 397.626,
+"line": 91
+},
+{
+"word": "değil,",
+"start": 397.654,
+"end": 398.03,
+"line": 91
+},
+{
+"word": "mesaj",
+"start": 398.062,
+"end": 398.384,
+"line": 91
+},
+{
+"word": "at;",
+"start": 398.412,
+"end": 398.627,
+"line": 91
+},
+{
+"word": "adresini",
+"start": 398.645,
+"end": 399.128,
+"line": 91
+},
+{
+"word": "yaz.",
+"start": 399.17,
+"end": 399.439,
+"line": 91
+},
+{
+"word": "Suyunu",
+"start": 399.812,
+"end": 400.146,
+"line": 92
+},
+{
+"word": "taksim",
+"start": 400.175,
+"end": 400.51,
+"line": 92
+},
+{
+"word": "et,",
+"start": 400.539,
+"end": 400.73,
+"line": 92
+},
+{
+"word": "paniği",
+"start": 400.746,
+"end": 401.08,
+"line": 92
+},
+{
+"word": "nefesinle",
+"start": 401.11,
+"end": 401.587,
+"line": 92
+},
+{
+"word": "yen.",
+"start": 401.629,
+"end": 401.867,
+"line": 92
+},
+{
+"word": "Kurtarıcılar",
+"start": 402.238,
+"end": 402.998,
+"line": 93
+},
+{
+"word": "gelince",
+"start": 403.064,
+"end": 403.532,
+"line": 93
+},
+{
+"word": "ses",
+"start": 403.573,
+"end": 403.806,
+"line": 93
+},
+{
+"word": "ver,",
+"start": 403.827,
+"end": 404.119,
+"line": 93
+},
+{
+"word": "acele",
+"start": 404.144,
+"end": 404.495,
+"line": 93
+},
+{
+"word": "etme.",
+"start": 404.526,
+"end": 404.876,
+"line": 93
+},
+{
+"word": "Bir",
+"start": 405.257,
+"end": 405.482,
+"line": 94
+},
+{
+"word": "şey",
+"start": 405.502,
+"end": 405.727,
+"line": 94
+},
+{
+"word": "daha:",
+"start": 405.747,
+"end": 406.085,
+"line": 94
+},
+{
+"word": "bu",
+"start": 406.115,
+"end": 406.284,
+"line": 94
+},
+{
+"word": "gece",
+"start": 406.298,
+"end": 406.58,
+"line": 94
+},
+{
+"word": "yatağının",
+"start": 406.605,
+"end": 407.168,
+"line": 94
+},
+{
+"word": "yanına",
+"start": 407.217,
+"end": 407.611,
+"line": 94
+},
+{
+"word": "bir",
+"start": 407.646,
+"end": 407.871,
+"line": 94
+},
+{
+"word": "şişe",
+"start": 407.891,
+"end": 408.173,
+"line": 94
+},
+{
+"word": "su,",
+"start": 408.197,
+"end": 408.422,
+"line": 94
+},
+{
+"word": "bir",
+"start": 408.442,
+"end": 408.667,
+"line": 94
+},
+{
+"word": "düdük",
+"start": 408.687,
+"end": 409.025,
+"line": 94
+},
+{
+"word": "ve",
+"start": 409.055,
+"end": 409.224,
+"line": 94
+},
+{
+"word": "bir",
+"start": 409.238,
+"end": 409.464,
+"line": 94
+},
+{
+"word": "el",
+"start": 409.483,
+"end": 409.652,
+"line": 94
+},
+{
+"word": "feneri",
+"start": 409.667,
+"end": 410.061,
+"line": 94
+},
+{
+"word": "koy.",
+"start": 410.096,
+"end": 410.378,
+"line": 94
+},
+{
+"word": "Mert'i",
+"start": 410.402,
+"end": 410.796,
+"line": 94
+},
+{
+"word": "hayatta",
+"start": 410.831,
+"end": 411.282,
+"line": 94
+},
+{
+"word": "tutan",
+"start": 411.321,
+"end": 411.659,
+"line": 94
+},
+{
+"word": "buydu.",
+"start": 411.688,
+"end": 412.083,
+"line": 94
+},
+{
+"word": "Sen",
+"start": 412.467,
+"end": 412.669,
+"line": 95
+},
+{
+"word": "olsan",
+"start": 412.687,
+"end": 412.989,
+"line": 95
+},
+{
+"word": "hangi",
+"start": 413.016,
+"end": 413.319,
+"line": 95
+},
+{
+"word": "durakta",
+"start": 413.345,
+"end": 413.749,
+"line": 95
+},
+{
+"word": "yanlış",
+"start": 413.784,
+"end": 414.137,
+"line": 95
+},
+{
+"word": "yapardın?",
+"start": 414.168,
+"end": 414.673,
+"line": 95
+},
+{
+"word": "Yorumlara",
+"start": 414.717,
+"end": 415.222,
+"line": 95
+},
+{
+"word": "yaz.",
+"start": 415.266,
+"end": 415.518,
+"line": 95
+}
+]
