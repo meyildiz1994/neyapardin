@@ -50,7 +50,7 @@ if not RANGE and JOBS > 1:
     lst = Path(f'{OUT}.parts.txt')
     lst.write_text(''.join(f"file '{Path(p).resolve().as_posix()}'\n" for p in parts), encoding='utf-8')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', str(lst), *ASRC, '-map', '0:v', '-map', '1:a',
-                    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', f'{(S.LEN + STING) / FPS}', *TAGS, OUT], check=True)
+                    '-c:v', 'copy', '-c:a', 'aac', '-ac', '2', '-b:a', '192k', '-af', 'apad', '-t', f'{(S.LEN + STING) / FPS}', *TAGS, OUT], check=True)
     for p in parts + [lst]:
         Path(p).unlink()
     print('COMPOSE_OK', S.LEN, 'missing', bad)
@@ -271,7 +271,7 @@ def rd(k, f):
 
 F0, F1 = map(int, RANGE.split(':')) if RANGE else (0, S.LEN)
 src = ASRC if not RANGE else []
-enc = ['-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', f'{(S.LEN + STING) / FPS}', *TAGS] if not RANGE else ['-an', '-threads', '2']
+enc = ['-c:a', 'aac', '-ac', '2', '-b:a', '192k', '-af', 'apad', '-t', f'{(S.LEN + STING) / FPS}', *TAGS] if not RANGE else ['-an', '-threads', '2']
 ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', *src,
                        '-c:v', 'libx264', '-crf', str(CRF), '-preset', 'medium', '-pix_fmt', 'yuv420p', *enc, OUT], stdin=subprocess.PIPE)
 bad = 0
