@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+reels/*/toon/
+reels/*/sound/
+*.blend
+*.blend1
+uzun/*/toon/
+uzun/*/sound/
+uzun/*/voice.wav
+uzun/*/urls.txt
+uzun/*/b*/voice.mp3

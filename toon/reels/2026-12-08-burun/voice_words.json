@@ -1,0 +1,642 @@
+[
+ {
+  "word": "Burnun",
+  "start": 0.0,
+  "end": 0.325,
+  "line": 1,
+  "i": 0,
+  "interp": false
+ },
+ {
+  "word": "kanadığında",
+  "start": 0.372,
+  "end": 0.917,
+  "line": 1,
+  "i": 1,
+  "interp": false
+ },
+ {
+  "word": "herkesin",
+  "start": 0.964,
+  "end": 1.335,
+  "line": 1,
+  "i": 2,
+  "interp": false
+ },
+ {
+  "word": "yaptığı",
+  "start": 1.393,
+  "end": 1.741,
+  "line": 1,
+  "i": 3,
+  "interp": false
+ },
+ {
+  "word": "ilk",
+  "start": 1.811,
+  "end": 2.02,
+  "line": 1,
+  "i": 4,
+  "interp": false
+ },
+ {
+  "word": "hareket",
+  "start": 2.067,
+  "end": 2.426,
+  "line": 1,
+  "i": 5,
+  "interp": false
+ },
+ {
+  "word": "aslında",
+  "start": 2.635,
+  "end": 3.088,
+  "line": 1,
+  "i": 6,
+  "interp": false
+ },
+ {
+  "word": "yanlış.",
+  "start": 3.135,
+  "end": 3.704,
+  "line": 1,
+  "i": 7,
+  "interp": false
+ },
+ {
+  "word": "Akşam",
+  "start": 4.412,
+  "end": 4.783,
+  "line": 2,
+  "i": 8,
+  "interp": false
+ },
+ {
+  "word": "yemeğinde",
+  "start": 4.841,
+  "end": 5.224,
+  "line": 2,
+  "i": 9,
+  "interp": false
+ },
+ {
+  "word": "burnun",
+  "start": 5.283,
+  "end": 5.631,
+  "line": 2,
+  "i": 10,
+  "interp": false
+ },
+ {
+  "word": "aniden",
+  "start": 5.735,
+  "end": 6.142,
+  "line": 2,
+  "i": 11,
+  "interp": false
+ },
+ {
+  "word": "kanamaya",
+  "start": 6.2,
+  "end": 6.583,
+  "line": 2,
+  "i": 12,
+  "interp": false
+ },
+ {
+  "word": "başladı.",
+  "start": 6.629,
+  "end": 7.221,
+  "line": 2,
+  "i": 13,
+  "interp": false
+ },
+ {
+  "word": "Masadaki",
+  "start": 7.558,
+  "end": 7.988,
+  "line": 3,
+  "i": 14,
+  "interp": false
+ },
+ {
+  "word": "herkes",
+  "start": 8.046,
+  "end": 8.429,
+  "line": 3,
+  "i": 15,
+  "interp": false
+ },
+ {
+  "word": "aynı",
+  "start": 8.51,
+  "end": 8.766,
+  "line": 3,
+  "i": 16,
+  "interp": false
+ },
+ {
+  "word": "şeyi",
+  "start": 8.812,
+  "end": 8.986,
+  "line": 3,
+  "i": 17,
+  "interp": false
+ },
+ {
+  "word": "söylüyor:",
+  "start": 9.033,
+  "end": 9.625,
+  "line": 3,
+  "i": 18,
+  "interp": false
+ },
+ {
+  "word": "başını",
+  "start": 9.834,
+  "end": 10.182,
+  "line": 3,
+  "i": 19,
+  "interp": false
+ },
+ {
+  "word": "geriye",
+  "start": 10.228,
+  "end": 10.519,
+  "line": 3,
+  "i": 20,
+  "interp": false
+ },
+ {
+  "word": "at!",
+  "start": 10.565,
+  "end": 10.925,
+  "line": 3,
+  "i": 21,
+  "interp": false
+ },
+ {
+  "word": "Sen",
+  "start": 11.169,
+  "end": 11.366,
+  "line": 4,
+  "i": 22,
+  "interp": false
+ },
+ {
+  "word": "olsan",
+  "start": 11.424,
+  "end": 11.68,
+  "line": 4,
+  "i": 23,
+  "interp": false
+ },
+ {
+  "word": "ne",
+  "start": 11.726,
+  "end": 11.796,
+  "line": 4,
+  "i": 24,
+  "interp": false
+ },
+ {
+  "word": "yapardın?",
+  "start": 11.819,
+  "end": 12.399,
+  "line": 4,
+  "i": 25,
+  "interp": false
+ },
+ {
+  "word": "Cevap:",
+  "start": 13.967,
+  "end": 14.559,
+  "line": 5,
+  "i": 26,
+  "interp": false
+ },
+ {
+  "word": "başını",
+  "start": 14.849,
+  "end": 15.186,
+  "line": 5,
+  "i": 27,
+  "interp": false
+ },
+ {
+  "word": "asla",
+  "start": 15.232,
+  "end": 15.592,
+  "line": 5,
+  "i": 28,
+  "interp": false
+ },
+ {
+  "word": "geriye",
+  "start": 15.673,
+  "end": 15.94,
+  "line": 5,
+  "i": 29,
+  "interp": false
+ },
+ {
+  "word": "atma.",
+  "start": 15.987,
+  "end": 16.498,
+  "line": 5,
+  "i": 30,
+  "interp": false
+ },
+ {
+  "word": "Kan",
+  "start": 16.881,
+  "end": 17.113,
+  "line": 6,
+  "i": 31,
+  "interp": false
+ },
+ {
+  "word": "boğazına",
+  "start": 17.171,
+  "end": 17.589,
+  "line": 6,
+  "i": 32,
+  "interp": false
+ },
+ {
+  "word": "akar,",
+  "start": 17.624,
+  "end": 18.03,
+  "line": 6,
+  "i": 33,
+  "interp": false
+ },
+ {
+  "word": "yutarsın,",
+  "start": 18.135,
+  "end": 18.843,
+  "line": 6,
+  "i": 34,
+  "interp": false
+ },
+ {
+  "word": "miden",
+  "start": 18.97,
+  "end": 19.307,
+  "line": 6,
+  "i": 35,
+  "interp": false
+ },
+ {
+  "word": "bulanır",
+  "start": 19.354,
+  "end": 19.69,
+  "line": 6,
+  "i": 36,
+  "interp": false
+ },
+ {
+  "word": "ve",
+  "start": 19.737,
+  "end": 19.83,
+  "line": 6,
+  "i": 37,
+  "interp": false
+ },
+ {
+  "word": "öksürebilirsin.",
+  "start": 19.864,
+  "end": 20.631,
+  "line": 6,
+  "i": 38,
+  "interp": false
+ },
+ {
+  "word": "Doğrusu:",
+  "start": 21.014,
+  "end": 21.49,
+  "line": 7,
+  "i": 39,
+  "interp": false
+ },
+ {
+  "word": "dik",
+  "start": 21.78,
+  "end": 21.954,
+  "line": 7,
+  "i": 40,
+  "interp": false
+ },
+ {
+  "word": "otur",
+  "start": 22.012,
+  "end": 22.244,
+  "line": 7,
+  "i": 41,
+  "interp": false
+ },
+ {
+  "word": "ve",
+  "start": 22.302,
+  "end": 22.384,
+  "line": 7,
+  "i": 42,
+  "interp": false
+ },
+ {
+  "word": "hafifçe",
+  "start": 22.43,
+  "end": 22.837,
+  "line": 7,
+  "i": 43,
+  "interp": false
+ },
+ {
+  "word": "öne",
+  "start": 22.883,
+  "end": 23.057,
+  "line": 7,
+  "i": 44,
+  "interp": false
+ },
+ {
+  "word": "eğil.",
+  "start": 23.104,
+  "end": 23.452,
+  "line": 7,
+  "i": 45,
+  "interp": false
+ },
+ {
+  "word": "Burnunun",
+  "start": 23.905,
+  "end": 24.288,
+  "line": 8,
+  "i": 46,
+  "interp": false
+ },
+ {
+  "word": "yumuşak",
+  "start": 24.334,
+  "end": 24.694,
+  "line": 8,
+  "i": 47,
+  "interp": false
+ },
+ {
+  "word": "kısmını",
+  "start": 24.729,
+  "end": 25.077,
+  "line": 8,
+  "i": 48,
+  "interp": false
+ },
+ {
+  "word": "iki",
+  "start": 25.135,
+  "end": 25.298,
+  "line": 8,
+  "i": 49,
+  "interp": false
+ },
+ {
+  "word": "parmakla",
+  "start": 25.344,
+  "end": 25.716,
+  "line": 8,
+  "i": 50,
+  "interp": false
+ },
+ {
+  "word": "sıkıştır.",
+  "start": 25.762,
+  "end": 26.273,
+  "line": 8,
+  "i": 51,
+  "interp": false
+ },
+ {
+  "word": "Ağzından",
+  "start": 26.61,
+  "end": 27.097,
+  "line": 9,
+  "i": 52,
+  "interp": false
+ },
+ {
+  "word": "nefes",
+  "start": 27.144,
+  "end": 27.399,
+  "line": 9,
+  "i": 53,
+  "interp": false
+ },
+ {
+  "word": "al",
+  "start": 27.504,
+  "end": 27.666,
+  "line": 9,
+  "i": 54,
+  "interp": false
+ },
+ {
+  "word": "ve",
+  "start": 27.724,
+  "end": 27.806,
+  "line": 9,
+  "i": 55,
+  "interp": false
+ },
+ {
+  "word": "on",
+  "start": 27.852,
+  "end": 27.991,
+  "line": 9,
+  "i": 56,
+  "interp": false
+ },
+ {
+  "word": "dakika",
+  "start": 28.038,
+  "end": 28.316,
+  "line": 9,
+  "i": 57,
+  "interp": false
+ },
+ {
+  "word": "bırakmadan",
+  "start": 28.363,
+  "end": 28.816,
+  "line": 9,
+  "i": 58,
+  "interp": false
+ },
+ {
+  "word": "bekle.",
+  "start": 28.862,
+  "end": 29.245,
+  "line": 9,
+  "i": 59,
+  "interp": false
+ },
+ {
+  "word": "On",
+  "start": 29.628,
+  "end": 29.803,
+  "line": 10,
+  "i": 60,
+  "interp": false
+ },
+ {
+  "word": "beş",
+  "start": 29.849,
+  "end": 30.012,
+  "line": 10,
+  "i": 61,
+  "interp": false
+ },
+ {
+  "word": "dakikada",
+  "start": 30.058,
+  "end": 30.441,
+  "line": 10,
+  "i": 62,
+  "interp": false
+ },
+ {
+  "word": "durmazsa",
+  "start": 30.476,
+  "end": 30.987,
+  "line": 10,
+  "i": 63,
+  "interp": false
+ },
+ {
+  "word": "ya",
+  "start": 31.196,
+  "end": 31.289,
+  "line": 10,
+  "i": 64,
+  "interp": false
+ },
+ {
+  "word": "da",
+  "start": 31.335,
+  "end": 31.404,
+  "line": 10,
+  "i": 65,
+  "interp": false
+ },
+ {
+  "word": "başına",
+  "start": 31.451,
+  "end": 31.741,
+  "line": 10,
+  "i": 66,
+  "interp": false
+ },
+ {
+  "word": "darbe",
+  "start": 31.788,
+  "end": 32.031,
+  "line": 10,
+  "i": 67,
+  "interp": false
+ },
+ {
+  "word": "aldıysan",
+  "start": 32.078,
+  "end": 32.554,
+  "line": 10,
+  "i": 68,
+  "interp": false
+ },
+ {
+  "word": "acile",
+  "start": 32.682,
+  "end": 33.03,
+  "line": 10,
+  "i": 69,
+  "interp": false
+ },
+ {
+  "word": "git,",
+  "start": 33.076,
+  "end": 33.401,
+  "line": 10,
+  "i": 70,
+  "interp": false
+ },
+ {
+  "word": "yüz",
+  "start": 33.529,
+  "end": 33.761,
+  "line": 10,
+  "i": 71,
+  "interp": false
+ },
+ {
+  "word": "on",
+  "start": 33.819,
+  "end": 33.924,
+  "line": 10,
+  "i": 72,
+  "interp": false
+ },
+ {
+  "word": "ikiyi",
+  "start": 33.97,
+  "end": 34.26,
+  "line": 10,
+  "i": 73,
+  "interp": false
+ },
+ {
+  "word": "ara.",
+  "start": 34.307,
+  "end": 34.62,
+  "line": 10,
+  "i": 74,
+  "interp": false
+ },
+ {
+  "word": "Sen",
+  "start": 35.004,
+  "end": 35.189,
+  "line": 11,
+  "i": 75,
+  "interp": false
+ },
+ {
+  "word": "ne",
+  "start": 35.247,
+  "end": 35.317,
+  "line": 11,
+  "i": 76,
+  "interp": false
+ },
+ {
+  "word": "yapardın?",
+  "start": 35.352,
+  "end": 35.898,
+  "line": 11,
+  "i": 77,
+  "interp": false
+ },
+ {
+  "word": "Yorumlara",
+  "start": 36.048,
+  "end": 36.501,
+  "line": 11,
+  "i": 78,
+  "interp": false
+ },
+ {
+  "word": "yaz.",
+  "start": 36.548,
+  "end": 36.966,
+  "line": 11,
+  "i": 79,
+  "interp": false
+ }
+]
